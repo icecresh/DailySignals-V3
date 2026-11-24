@@ -1,0 +1,3079 @@
+{
+  "date": "2026-11-24",
+  "as_of_utc": "2026-11-24T14:55:38.873814+00:00",
+  "status": "RESEARCH_ONLY_NOT_PRODUCTION_AUTHORIZED",
+  "sources": [
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+      "rows": 110
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+      "rows": 192
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+      "rows": 175
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+      "rows": 186
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+      "rows": 90
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+      "rows": 108
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+      "rows": 129
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+      "rows": 162
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+      "rows": 120
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+      "rows": 120
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+      "rows": 99
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F2.csv",
+      "rows": 379
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+      "rows": 305
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
+      "rows": 311
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+      "rows": 108
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+      "rows": 98
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+      "rows": 81
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
+      "rows": 77
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC2.csv",
+      "rows": 79
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC3.csv",
+      "rows": 74
+    }
+  ],
+  "warnings": [],
+  "historical_rows": 21975,
+  "feature_rows": 20051,
+  "split_dates": {
+    "calibration_start": "2025-08-27",
+    "holdout_start": "2026-03-04"
+  },
+  "evaluations": {
+    "fh_o05": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11728,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.20652,
+        "xgboost": 0.20659,
+        "logistic": 0.20662,
+        "catboost": 0.20665,
+        "lightgbm": 0.20707,
+        "random_forest": 0.2081,
+        "poisson": 0.20845,
+        "hist_gradient_boosting": 0.20868
+      },
+      "selected": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.20123,
+        "log_loss": 0.59155,
+        "observed": 0.71801,
+        "predicted": 0.70991
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.20155,
+        "log_loss": 0.59351,
+        "observed": 0.71801,
+        "predicted": 0.71664
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.18598,
+        "catboost": 0.1861,
+        "xgboost": 0.18663,
+        "extra_trees": 0.18674,
+        "lightgbm": 0.18722,
+        "poisson": 0.18829,
+        "random_forest": 0.1887,
+        "hist_gradient_boosting": 0.19029
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.17158,
+        "log_loss": 0.52593,
+        "observed": 0.77805,
+        "predicted": 0.7567
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.17229,
+        "log_loss": 0.52883,
+        "observed": 0.77805,
+        "predicted": 0.76223
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.24775,
+        "logistic": 0.24808,
+        "xgboost": 0.24822,
+        "hist_gradient_boosting": 0.24845,
+        "extra_trees": 0.24867,
+        "lightgbm": 0.24898,
+        "random_forest": 0.24966,
+        "poisson": 0.25306
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.24414,
+        "log_loss": 0.68131,
+        "observed": 0.54478,
+        "predicted": 0.51886
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.24565,
+        "log_loss": 0.68792,
+        "observed": 0.54478,
+        "predicted": 0.53276
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "btts": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.24807,
+        "catboost": 0.24817,
+        "extra_trees": 0.24856,
+        "xgboost": 0.24893,
+        "lightgbm": 0.24956,
+        "poisson": 0.24989,
+        "random_forest": 0.25022,
+        "hist_gradient_boosting": 0.25123
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "extra_trees"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.24598,
+        "log_loss": 0.68504,
+        "observed": 0.55659,
+        "predicted": 0.53515
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.24639,
+        "log_loss": 0.68589,
+        "observed": 0.55659,
+        "predicted": 0.5442
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "home_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "xgboost": 0.22879,
+        "lightgbm": 0.2289,
+        "logistic": 0.22893,
+        "catboost": 0.22911,
+        "extra_trees": 0.22924,
+        "random_forest": 0.22987,
+        "hist_gradient_boosting": 0.23068,
+        "poisson": 0.23421
+      },
+      "selected": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.22956,
+        "log_loss": 0.65066,
+        "observed": 0.44119,
+        "predicted": 0.43288
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.23059,
+        "log_loss": 0.65412,
+        "observed": 0.44119,
+        "predicted": 0.43004
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "draw": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19495,
+        "xgboost": 0.19499,
+        "logistic": 0.19502,
+        "extra_trees": 0.19532,
+        "lightgbm": 0.19544,
+        "poisson": 0.1958,
+        "hist_gradient_boosting": 0.19616,
+        "random_forest": 0.19658
+      },
+      "selected": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.1895,
+        "log_loss": 0.56671,
+        "observed": 0.25369,
+        "predicted": 0.26061
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.19004,
+        "log_loss": 0.57127,
+        "observed": 0.25369,
+        "predicted": 0.25858
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "away_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.20067,
+        "catboost": 0.20084,
+        "xgboost": 0.20092,
+        "lightgbm": 0.20122,
+        "extra_trees": 0.20143,
+        "random_forest": 0.20299,
+        "hist_gradient_boosting": 0.20316,
+        "poisson": 0.20688
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.19692,
+        "log_loss": 0.57874,
+        "observed": 0.30512,
+        "predicted": 0.30734
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.19707,
+        "log_loss": 0.58061,
+        "observed": 0.30512,
+        "predicted": 0.30805
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_1x": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.20066,
+        "catboost": 0.20084,
+        "xgboost": 0.20092,
+        "lightgbm": 0.20122,
+        "extra_trees": 0.20143,
+        "hist_gradient_boosting": 0.20266,
+        "random_forest": 0.20299,
+        "poisson": 0.20688
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.19692,
+        "log_loss": 0.57874,
+        "observed": 0.69488,
+        "predicted": 0.69267
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.19707,
+        "log_loss": 0.5806,
+        "observed": 0.69488,
+        "predicted": 0.69192
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_x2": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "xgboost": 0.22879,
+        "lightgbm": 0.2289,
+        "logistic": 0.22894,
+        "catboost": 0.22911,
+        "extra_trees": 0.22924,
+        "random_forest": 0.22987,
+        "hist_gradient_boosting": 0.23016,
+        "poisson": 0.23421
+      },
+      "selected": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.22956,
+        "log_loss": 0.65066,
+        "observed": 0.55881,
+        "predicted": 0.5671
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.23048,
+        "log_loss": 0.65384,
+        "observed": 0.55881,
+        "predicted": 0.57004
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_12": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11730,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19495,
+        "xgboost": 0.19499,
+        "logistic": 0.19502,
+        "hist_gradient_boosting": 0.19526,
+        "extra_trees": 0.19532,
+        "lightgbm": 0.19544,
+        "poisson": 0.1958,
+        "random_forest": 0.19658
+      },
+      "selected": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.1895,
+        "log_loss": 0.56671,
+        "observed": 0.74631,
+        "predicted": 0.73939
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.19,
+        "log_loss": 0.57117,
+        "observed": 0.74631,
+        "predicted": 0.7414
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "corners_o65": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11727,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.13835,
+        "catboost": 0.13836,
+        "xgboost": 0.13849,
+        "lightgbm": 0.13858,
+        "extra_trees": 0.13881,
+        "hist_gradient_boosting": 0.13906,
+        "random_forest": 0.13917,
+        "poisson": 0.14828
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.12895,
+        "log_loss": 0.42521,
+        "observed": 0.8467,
+        "predicted": 0.83974
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.12943,
+        "log_loss": 0.43289,
+        "observed": 0.8467,
+        "predicted": 0.84264
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11728,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.08407,
+        "hist_gradient_boosting": 0.08408,
+        "catboost": 0.08417,
+        "xgboost": 0.08425,
+        "logistic": 0.08439,
+        "lightgbm": 0.08441,
+        "random_forest": 0.08445,
+        "poisson": 0.08569
+      },
+      "selected": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.09849,
+        "log_loss": 0.34556,
+        "observed": 0.8878,
+        "predicted": 0.88463
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.09905,
+        "log_loss": 0.34873,
+        "observed": 0.8878,
+        "predicted": 0.90301
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11728,
+        "calibration": 4257,
+        "holdout": 4064
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.17088,
+        "catboost": 0.17105,
+        "hist_gradient_boosting": 0.17126,
+        "xgboost": 0.17152,
+        "lightgbm": 0.17165,
+        "logistic": 0.1721,
+        "random_forest": 0.17246,
+        "poisson": 0.17697
+      },
+      "selected": [
+        "extra_trees",
+        "catboost",
+        "hist_gradient_boosting"
+      ],
+      "holdout_raw": {
+        "n": 4064,
+        "brier": 0.18916,
+        "log_loss": 0.5636,
+        "observed": 0.73622,
+        "predicted": 0.74311
+      },
+      "holdout_calibrated": {
+        "n": 4064,
+        "brier": 0.19034,
+        "log_loss": 0.56679,
+        "observed": 0.73622,
+        "predicted": 0.76934
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    }
+  },
+  "fixtures_seen": 14,
+  "fixture_issues": [
+    {
+      "league": "E0",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "E1",
+      "fixture": "Charlton Athletic vs Lincoln City",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Lincoln City"
+    },
+    {
+      "league": "E1",
+      "fixture": "Norwich City vs Queens Park Rangers",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Norwich City",
+      "unmapped_away": "Queens Park Rangers"
+    },
+    {
+      "league": "E1",
+      "fixture": "Wolverhampton Wanderers vs Derby County",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Derby County"
+    },
+    {
+      "league": "E2",
+      "fixture": "Blackpool vs Leicester City",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Leicester City"
+    },
+    {
+      "league": "E2",
+      "fixture": "Bradford City vs Barnsley",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Bradford City",
+      "unmapped_away": null
+    },
+    {
+      "league": "E2",
+      "fixture": "Bromley vs Wycombe Wanderers",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Wycombe Wanderers"
+    },
+    {
+      "league": "E2",
+      "fixture": "Stevenage vs Sheffield Wednesday",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Sheffield Wednesday"
+    },
+    {
+      "league": "E3",
+      "fixture": "Port Vale vs Northampton Town",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Northampton Town"
+    },
+    {
+      "league": "D1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "D2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SP1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SP2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "I1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "F1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "F2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "N1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "B1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "P1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC3",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    }
+  ],
+  "competitions_configured": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "D1",
+    "D2",
+    "SP1",
+    "SP2",
+    "I1",
+    "I2",
+    "F1",
+    "F2",
+    "N1",
+    "B1",
+    "P1",
+    "SC0",
+    "SC1",
+    "SC2",
+    "SC3"
+  ],
+  "fixture_exclusion_counts": {
+    "NO_SCHEDULED_EVENTS": 14,
+    "UNMAPPED_TEAM": 8
+  },
+  "evaluated_cells": 182,
+  "research_qualified": [
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6973,
+        "xgboost": 0.7003,
+        "logistic": 0.6841
+      },
+      "model_disagreement": 0.0161,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "ft_o15",
+      "probability": 0.7463,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7437,
+        "catboost": 0.7419,
+        "xgboost": 0.7359
+      },
+      "model_disagreement": 0.0078,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "dc_1x",
+      "probability": 0.7116,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.6975,
+        "catboost": 0.704,
+        "xgboost": 0.7181
+      },
+      "model_disagreement": 0.0206,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "dc_12",
+      "probability": 0.7283,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7358,
+        "xgboost": 0.7307,
+        "logistic": 0.7593
+      },
+      "model_disagreement": 0.0287,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "corners_o65",
+      "probability": 0.8624,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8669,
+        "catboost": 0.8545,
+        "xgboost": 0.8579
+      },
+      "model_disagreement": 0.0123,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Bristol City",
+        "away": "Wrexham",
+        "display": "Bristol City vs Wrexham",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880148"
+      },
+      "market": "cards_o15",
+      "probability": 0.9138,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8857,
+        "hist_gradient_boosting": 0.9111,
+        "catboost": 0.8642
+      },
+      "model_disagreement": 0.0468,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "fh_o05",
+      "probability": 0.7722,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7596,
+        "xgboost": 0.7329,
+        "logistic": 0.7551
+      },
+      "model_disagreement": 0.0266,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "ft_o15",
+      "probability": 0.8041,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8077,
+        "catboost": 0.7705,
+        "xgboost": 0.7761
+      },
+      "model_disagreement": 0.0372,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "dc_1x",
+      "probability": 0.7877,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8085,
+        "catboost": 0.7785,
+        "xgboost": 0.7895
+      },
+      "model_disagreement": 0.0301,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7301,
+        "xgboost": 0.7212,
+        "logistic": 0.754
+      },
+      "model_disagreement": 0.0328,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "corners_o65",
+      "probability": 0.8828,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8844,
+        "catboost": 0.8721,
+        "xgboost": 0.8834
+      },
+      "model_disagreement": 0.0123,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Cardiff",
+        "away": "Preston",
+        "display": "Cardiff City vs Preston North End",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880147"
+      },
+      "market": "cards_o15",
+      "probability": 0.8715,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8592,
+        "hist_gradient_boosting": 0.8526,
+        "catboost": 0.8791
+      },
+      "model_disagreement": 0.0265,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "fh_o05",
+      "probability": 0.7722,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7428,
+        "xgboost": 0.7819,
+        "logistic": 0.7662
+      },
+      "model_disagreement": 0.0391,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "ft_o15",
+      "probability": 0.8254,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8315,
+        "catboost": 0.8104,
+        "xgboost": 0.8393
+      },
+      "model_disagreement": 0.0289,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "home_win",
+      "probability": 0.7064,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.6507,
+        "lightgbm": 0.6629,
+        "logistic": 0.6797
+      },
+      "model_disagreement": 0.029,
+      "holdout_brier": 0.23059,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "dc_1x",
+      "probability": 0.863,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8693,
+        "catboost": 0.8313,
+        "xgboost": 0.8735
+      },
+      "model_disagreement": 0.0422,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "dc_12",
+      "probability": 0.8195,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7739,
+        "xgboost": 0.7702,
+        "logistic": 0.7861
+      },
+      "model_disagreement": 0.0159,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "corners_o65",
+      "probability": 0.8828,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.88,
+        "catboost": 0.8674,
+        "xgboost": 0.8894
+      },
+      "model_disagreement": 0.022,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Middlesbrough",
+        "away": "Swansea",
+        "display": "Middlesbrough vs Swansea City",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880145"
+      },
+      "market": "cards_o15",
+      "probability": 0.8694,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8312,
+        "hist_gradient_boosting": 0.8711,
+        "catboost": 0.8574
+      },
+      "model_disagreement": 0.0398,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "fh_o05",
+      "probability": 0.7722,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7063,
+        "xgboost": 0.7501,
+        "logistic": 0.7631
+      },
+      "model_disagreement": 0.0568,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "ft_o15",
+      "probability": 0.8082,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8031,
+        "catboost": 0.7934,
+        "xgboost": 0.7913
+      },
+      "model_disagreement": 0.0118,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "dc_x2",
+      "probability": 0.7266,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.7129,
+        "lightgbm": 0.7208,
+        "logistic": 0.6956
+      },
+      "model_disagreement": 0.0252,
+      "holdout_brier": 0.23048,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "dc_12",
+      "probability": 0.7283,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7408,
+        "xgboost": 0.7445,
+        "logistic": 0.7539
+      },
+      "model_disagreement": 0.0131,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "corners_o65",
+      "probability": 0.8624,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8592,
+        "catboost": 0.8588,
+        "xgboost": 0.8437
+      },
+      "model_disagreement": 0.0155,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Portsmouth",
+        "away": "West Ham",
+        "display": "Portsmouth vs West Ham United",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880143"
+      },
+      "market": "cards_o15",
+      "probability": 0.9006,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8784,
+        "hist_gradient_boosting": 0.8937,
+        "catboost": 0.8805
+      },
+      "model_disagreement": 0.0153,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "fh_o05",
+      "probability": 0.735,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7473,
+        "xgboost": 0.7323,
+        "logistic": 0.7314
+      },
+      "model_disagreement": 0.0159,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "ft_o15",
+      "probability": 0.7649,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7772,
+        "catboost": 0.7774,
+        "xgboost": 0.7698
+      },
+      "model_disagreement": 0.0076,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "dc_x2",
+      "probability": 0.7214,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.6793,
+        "lightgbm": 0.6767,
+        "logistic": 0.6764
+      },
+      "model_disagreement": 0.0029,
+      "holdout_brier": 0.23048,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "dc_12",
+      "probability": 0.7283,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7373,
+        "xgboost": 0.7337,
+        "logistic": 0.7551
+      },
+      "model_disagreement": 0.0214,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "corners_o65",
+      "probability": 0.8114,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8305,
+        "catboost": 0.8297,
+        "xgboost": 0.8178
+      },
+      "model_disagreement": 0.0127,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E1",
+        "home": "Sheffield United",
+        "away": "Southampton",
+        "display": "Sheffield United vs Southampton",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401880142"
+      },
+      "market": "cards_o15",
+      "probability": 0.9006,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8905,
+        "hist_gradient_boosting": 0.8749,
+        "catboost": 0.8865
+      },
+      "model_disagreement": 0.0157,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "fh_o05",
+      "probability": 0.7035,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6928,
+        "xgboost": 0.715,
+        "logistic": 0.7194
+      },
+      "model_disagreement": 0.0265,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "ft_o15",
+      "probability": 0.75,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7664,
+        "catboost": 0.7549,
+        "xgboost": 0.768
+      },
+      "model_disagreement": 0.0131,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "dc_x2",
+      "probability": 0.769,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.7619,
+        "lightgbm": 0.749,
+        "logistic": 0.7611
+      },
+      "model_disagreement": 0.0129,
+      "holdout_brier": 0.23048,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7329,
+        "xgboost": 0.7189,
+        "logistic": 0.7246
+      },
+      "model_disagreement": 0.0141,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "corners_o65",
+      "probability": 0.8432,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8402,
+        "catboost": 0.8344,
+        "xgboost": 0.8496
+      },
+      "model_disagreement": 0.0152,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "E3",
+        "home": "Crawley Town",
+        "away": "Barnet",
+        "display": "Crawley Town vs Barnet",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401881358"
+      },
+      "market": "cards_o15",
+      "probability": 0.9166,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8844,
+        "hist_gradient_boosting": 0.8989,
+        "catboost": 0.8874
+      },
+      "model_disagreement": 0.0145,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Juve Stabia",
+        "away": "Catanzaro",
+        "display": "Juve Stabia vs Catanzaro",
+        "kickoff": "2026-11-24T18:00Z",
+        "event_id": "401899536"
+      },
+      "market": "ft_o15",
+      "probability": 0.7049,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.729,
+        "catboost": 0.6962,
+        "xgboost": 0.6689
+      },
+      "model_disagreement": 0.0601,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Juve Stabia",
+        "away": "Catanzaro",
+        "display": "Juve Stabia vs Catanzaro",
+        "kickoff": "2026-11-24T18:00Z",
+        "event_id": "401899536"
+      },
+      "market": "dc_1x",
+      "probability": 0.7569,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7771,
+        "catboost": 0.7529,
+        "xgboost": 0.7701
+      },
+      "model_disagreement": 0.0242,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Juve Stabia",
+        "away": "Catanzaro",
+        "display": "Juve Stabia vs Catanzaro",
+        "kickoff": "2026-11-24T18:00Z",
+        "event_id": "401899536"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7257,
+        "xgboost": 0.7248,
+        "logistic": 0.7374
+      },
+      "model_disagreement": 0.0126,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Juve Stabia",
+        "away": "Catanzaro",
+        "display": "Juve Stabia vs Catanzaro",
+        "kickoff": "2026-11-24T18:00Z",
+        "event_id": "401899536"
+      },
+      "market": "corners_o65",
+      "probability": 0.8432,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8394,
+        "catboost": 0.8324,
+        "xgboost": 0.8525
+      },
+      "model_disagreement": 0.0201,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Juve Stabia",
+        "away": "Catanzaro",
+        "display": "Juve Stabia vs Catanzaro",
+        "kickoff": "2026-11-24T18:00Z",
+        "event_id": "401899536"
+      },
+      "market": "cards_o15",
+      "probability": 0.9006,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8841,
+        "hist_gradient_boosting": 0.8897,
+        "catboost": 0.8806
+      },
+      "model_disagreement": 0.0091,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6967,
+        "xgboost": 0.6733,
+        "logistic": 0.7095
+      },
+      "model_disagreement": 0.0362,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "ft_o15",
+      "probability": 0.7257,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7551,
+        "catboost": 0.7358,
+        "xgboost": 0.7227
+      },
+      "model_disagreement": 0.0324,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "dc_1x",
+      "probability": 0.8197,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8084,
+        "catboost": 0.8029,
+        "xgboost": 0.7922
+      },
+      "model_disagreement": 0.0162,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7226,
+        "xgboost": 0.7158,
+        "logistic": 0.7412
+      },
+      "model_disagreement": 0.0255,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "corners_o65",
+      "probability": 0.8432,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8425,
+        "catboost": 0.8376,
+        "xgboost": 0.842
+      },
+      "model_disagreement": 0.005,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Benevento",
+        "away": "Empoli",
+        "display": "Benevento vs Empoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899539"
+      },
+      "market": "cards_o15",
+      "probability": 0.9166,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.9053,
+        "hist_gradient_boosting": 0.9178,
+        "catboost": 0.9012
+      },
+      "model_disagreement": 0.0166,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7267,
+        "xgboost": 0.7006,
+        "logistic": 0.6811
+      },
+      "model_disagreement": 0.0456,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "ft_o15",
+      "probability": 0.7257,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7209,
+        "catboost": 0.7255,
+        "xgboost": 0.7187
+      },
+      "model_disagreement": 0.0068,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "dc_x2",
+      "probability": 0.7214,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.6695,
+        "lightgbm": 0.6972,
+        "logistic": 0.7191
+      },
+      "model_disagreement": 0.0496,
+      "holdout_brier": 0.23048,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7319,
+        "xgboost": 0.7246,
+        "logistic": 0.7244
+      },
+      "model_disagreement": 0.0075,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "corners_o65",
+      "probability": 0.8114,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7928,
+        "catboost": 0.8138,
+        "xgboost": 0.789
+      },
+      "model_disagreement": 0.0248,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Cesena",
+        "away": "Ascoli",
+        "display": "Cesena vs Ascoli",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899538"
+      },
+      "market": "cards_o15",
+      "probability": 0.9006,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8908,
+        "hist_gradient_boosting": 0.853,
+        "catboost": 0.8942
+      },
+      "model_disagreement": 0.0412,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6628,
+        "xgboost": 0.7123,
+        "logistic": 0.7298
+      },
+      "model_disagreement": 0.067,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "ft_o15",
+      "probability": 0.7463,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7891,
+        "catboost": 0.7491,
+        "xgboost": 0.7167
+      },
+      "model_disagreement": 0.0723,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "dc_1x",
+      "probability": 0.8222,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.823,
+        "catboost": 0.8111,
+        "xgboost": 0.8092
+      },
+      "model_disagreement": 0.0138,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "dc_12",
+      "probability": 0.7395,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7527,
+        "xgboost": 0.7521,
+        "logistic": 0.7509
+      },
+      "model_disagreement": 0.0018,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "corners_o65",
+      "probability": 0.8114,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.822,
+        "catboost": 0.8157,
+        "xgboost": 0.7973
+      },
+      "model_disagreement": 0.0247,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Palermo",
+        "away": "Sudtirol",
+        "display": "Palermo vs Sudtirol",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899532"
+      },
+      "market": "cards_o15",
+      "probability": 0.9006,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8845,
+        "hist_gradient_boosting": 0.8856,
+        "catboost": 0.8729
+      },
+      "model_disagreement": 0.0127,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Vicenza",
+        "away": "Carrarese",
+        "display": "Vicenza vs Carrarese",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899535"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6905,
+        "xgboost": 0.6753,
+        "logistic": 0.7092
+      },
+      "model_disagreement": 0.0338,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Vicenza",
+        "away": "Carrarese",
+        "display": "Vicenza vs Carrarese",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899535"
+      },
+      "market": "ft_o15",
+      "probability": 0.7463,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7523,
+        "catboost": 0.7248,
+        "xgboost": 0.7393
+      },
+      "model_disagreement": 0.0275,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Vicenza",
+        "away": "Carrarese",
+        "display": "Vicenza vs Carrarese",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899535"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7319,
+        "xgboost": 0.7297,
+        "logistic": 0.7305
+      },
+      "model_disagreement": 0.0022,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Vicenza",
+        "away": "Carrarese",
+        "display": "Vicenza vs Carrarese",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899535"
+      },
+      "market": "corners_o65",
+      "probability": 0.8432,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8497,
+        "catboost": 0.8308,
+        "xgboost": 0.8162
+      },
+      "model_disagreement": 0.0334,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Vicenza",
+        "away": "Carrarese",
+        "display": "Vicenza vs Carrarese",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899535"
+      },
+      "market": "cards_o15",
+      "probability": 0.9166,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.9098,
+        "hist_gradient_boosting": 0.8924,
+        "catboost": 0.8916
+      },
+      "model_disagreement": 0.0182,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "fh_o05",
+      "probability": 0.7025,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.6974,
+        "xgboost": 0.6967,
+        "logistic": 0.6815
+      },
+      "model_disagreement": 0.0159,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "ft_o15",
+      "probability": 0.7257,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7024,
+        "catboost": 0.7111,
+        "xgboost": 0.71
+      },
+      "model_disagreement": 0.0087,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "dc_x2",
+      "probability": 0.7266,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.6948,
+        "lightgbm": 0.6831,
+        "logistic": 0.7319
+      },
+      "model_disagreement": 0.0488,
+      "holdout_brier": 0.23048,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "dc_12",
+      "probability": 0.7257,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7318,
+        "xgboost": 0.7391,
+        "logistic": 0.7231
+      },
+      "model_disagreement": 0.016,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "corners_o65",
+      "probability": 0.8114,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8026,
+        "catboost": 0.8147,
+        "xgboost": 0.7946
+      },
+      "model_disagreement": 0.0201,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I2",
+        "home": "Virtus Entella",
+        "away": "Verona",
+        "display": "Virtus Entella vs Hellas Verona",
+        "kickoff": "2026-11-24T19:00Z",
+        "event_id": "401899530"
+      },
+      "market": "cards_o15",
+      "probability": 0.9166,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8818,
+        "hist_gradient_boosting": 0.8967,
+        "catboost": 0.8925
+      },
+      "model_disagreement": 0.0149,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Hibernian",
+        "away": "Dundee",
+        "display": "Hibernian vs Dundee",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401878348"
+      },
+      "market": "fh_o05",
+      "probability": 0.7232,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7322,
+        "xgboost": 0.7306,
+        "logistic": 0.7328
+      },
+      "model_disagreement": 0.0023,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Hibernian",
+        "away": "Dundee",
+        "display": "Hibernian vs Dundee",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401878348"
+      },
+      "market": "ft_o15",
+      "probability": 0.8082,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7914,
+        "catboost": 0.798,
+        "xgboost": 0.811
+      },
+      "model_disagreement": 0.0195,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Hibernian",
+        "away": "Dundee",
+        "display": "Hibernian vs Dundee",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401878348"
+      },
+      "market": "dc_12",
+      "probability": 0.7283,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7372,
+        "xgboost": 0.7373,
+        "logistic": 0.769
+      },
+      "model_disagreement": 0.0318,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Hibernian",
+        "away": "Dundee",
+        "display": "Hibernian vs Dundee",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401878348"
+      },
+      "market": "corners_o65",
+      "probability": 0.8742,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.893,
+        "catboost": 0.8643,
+        "xgboost": 0.8623
+      },
+      "model_disagreement": 0.0308,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Hibernian",
+        "away": "Dundee",
+        "display": "Hibernian vs Dundee",
+        "kickoff": "2026-11-24T19:45Z",
+        "event_id": "401878348"
+      },
+      "market": "cards_o15",
+      "probability": 0.8718,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8778,
+        "hist_gradient_boosting": 0.8842,
+        "catboost": 0.8626
+      },
+      "model_disagreement": 0.0216,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "fh_o05",
+      "probability": 0.7722,
+      "models": [
+        "extra_trees",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7802,
+        "xgboost": 0.7571,
+        "logistic": 0.7655
+      },
+      "model_disagreement": 0.0231,
+      "holdout_brier": 0.20155,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "ft_o15",
+      "probability": 0.9032,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8288,
+        "catboost": 0.8233,
+        "xgboost": 0.8436
+      },
+      "model_disagreement": 0.0203,
+      "holdout_brier": 0.17229,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "ft_o25",
+      "probability": 0.7284,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.6275,
+        "logistic": 0.6209,
+        "xgboost": 0.6517
+      },
+      "model_disagreement": 0.0308,
+      "holdout_brier": 0.24565,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "home_win",
+      "probability": 0.8333,
+      "models": [
+        "xgboost",
+        "lightgbm",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "xgboost": 0.7455,
+        "lightgbm": 0.7232,
+        "logistic": 0.6809
+      },
+      "model_disagreement": 0.0646,
+      "holdout_brier": 0.23059,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "dc_1x",
+      "probability": 0.9634,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8704,
+        "catboost": 0.8621,
+        "xgboost": 0.9064
+      },
+      "model_disagreement": 0.0443,
+      "holdout_brier": 0.19707,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "dc_12",
+      "probability": 0.8195,
+      "models": [
+        "catboost",
+        "xgboost",
+        "logistic"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7686,
+        "xgboost": 0.7884,
+        "logistic": 0.785
+      },
+      "model_disagreement": 0.0198,
+      "holdout_brier": 0.19,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "corners_o65",
+      "probability": 0.8846,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.892,
+        "catboost": 0.8786,
+        "xgboost": 0.8984
+      },
+      "model_disagreement": 0.0198,
+      "holdout_brier": 0.12943,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SC0",
+        "home": "Rangers",
+        "away": "Aberdeen",
+        "display": "Rangers vs Aberdeen",
+        "kickoff": "2026-11-24T20:00Z",
+        "event_id": "401878345"
+      },
+      "market": "cards_o15",
+      "probability": 0.8694,
+      "models": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8352,
+        "hist_gradient_boosting": 0.8456,
+        "catboost": 0.8635
+      },
+      "model_disagreement": 0.0282,
+      "holdout_brier": 0.09905,
+      "status": "QUALIFIED"
+    }
+  ],
+  "publication_authorized": false,
+  "notes": [
+    "Models calibrated on a middle time slice, tested on a later holdout.",
+    "Models are research candidates, not independently approved for publication.",
+    "Cards are yellow cards only; verify settlement conventions.",
+    "Only verified ESPN pre-match fixtures with exact mapped teams evaluated.",
+    "No historical odds used."
+  ]
+}
