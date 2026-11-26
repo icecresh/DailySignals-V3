@@ -1,0 +1,954 @@
+{
+  "date": "2026-11-26",
+  "as_of_utc": "2026-11-26T13:57:40.721839+00:00",
+  "status": "RESEARCH_ONLY_NOT_PRODUCTION_AUTHORIZED",
+  "sources": [
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+      "rows": 110
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+      "rows": 204
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+      "rows": 179
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+      "rows": 188
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+      "rows": 90
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+      "rows": 108
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+      "rows": 129
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+      "rows": 162
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+      "rows": 120
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+      "rows": 130
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+      "rows": 99
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F2.csv",
+      "rows": 379
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+      "rows": 305
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
+      "rows": 311
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+      "rows": 108
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+      "rows": 98
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+      "rows": 83
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
+      "rows": 77
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC2.csv",
+      "rows": 79
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC3.csv",
+      "rows": 74
+    }
+  ],
+  "warnings": [
+    {
+      "error": "ZERO_ELIGIBLE_FIXTURES",
+      "detail": "Inspect source coverage, prematch status and unmapped teams"
+    }
+  ],
+  "historical_rows": 22005,
+  "feature_rows": 20081,
+  "split_dates": {
+    "calibration_start": "2025-08-29",
+    "holdout_start": "2026-03-05"
+  },
+  "evaluations": {
+    "fh_o05": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11729,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.20646,
+        "logistic": 0.20658,
+        "catboost": 0.20663,
+        "xgboost": 0.20667,
+        "lightgbm": 0.20694,
+        "random_forest": 0.20786,
+        "hist_gradient_boosting": 0.20812,
+        "poisson": 0.20842
+      },
+      "selected": [
+        "extra_trees",
+        "logistic",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.20122,
+        "log_loss": 0.59155,
+        "observed": 0.71796,
+        "predicted": 0.70945
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.20127,
+        "log_loss": 0.59128,
+        "observed": 0.71796,
+        "predicted": 0.71696
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.18601,
+        "catboost": 0.18613,
+        "xgboost": 0.18665,
+        "extra_trees": 0.18675,
+        "lightgbm": 0.18732,
+        "poisson": 0.18836,
+        "random_forest": 0.18878,
+        "hist_gradient_boosting": 0.18966
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.17148,
+        "log_loss": 0.5257,
+        "observed": 0.77824,
+        "predicted": 0.75674
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.17216,
+        "log_loss": 0.52903,
+        "observed": 0.77824,
+        "predicted": 0.76272
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.2478,
+        "logistic": 0.24808,
+        "xgboost": 0.24834,
+        "extra_trees": 0.24861,
+        "lightgbm": 0.24874,
+        "hist_gradient_boosting": 0.249,
+        "random_forest": 0.25015,
+        "poisson": 0.25308
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.24417,
+        "log_loss": 0.68137,
+        "observed": 0.54423,
+        "predicted": 0.51879
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.2456,
+        "log_loss": 0.68579,
+        "observed": 0.54423,
+        "predicted": 0.53391
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "btts": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.24803,
+        "logistic": 0.24807,
+        "extra_trees": 0.24862,
+        "xgboost": 0.24889,
+        "lightgbm": 0.24981,
+        "poisson": 0.24995,
+        "random_forest": 0.25034,
+        "hist_gradient_boosting": 0.25054
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.24604,
+        "log_loss": 0.68516,
+        "observed": 0.55624,
+        "predicted": 0.53533
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.24631,
+        "log_loss": 0.68571,
+        "observed": 0.55624,
+        "predicted": 0.54505
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "home_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.22892,
+        "lightgbm": 0.22894,
+        "xgboost": 0.22911,
+        "catboost": 0.22912,
+        "extra_trees": 0.22921,
+        "random_forest": 0.22973,
+        "hist_gradient_boosting": 0.23054,
+        "poisson": 0.2342
+      },
+      "selected": [
+        "logistic",
+        "lightgbm",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.22945,
+        "log_loss": 0.65047,
+        "observed": 0.44156,
+        "predicted": 0.4329
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.23123,
+        "log_loss": 0.65561,
+        "observed": 0.44156,
+        "predicted": 0.42956
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "draw": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19493,
+        "logistic": 0.19499,
+        "xgboost": 0.19503,
+        "extra_trees": 0.19539,
+        "lightgbm": 0.19562,
+        "poisson": 0.19576,
+        "hist_gradient_boosting": 0.19622,
+        "random_forest": 0.19677
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.18958,
+        "log_loss": 0.56687,
+        "observed": 0.25386,
+        "predicted": 0.26075
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.18986,
+        "log_loss": 0.57072,
+        "observed": 0.25386,
+        "predicted": 0.25885
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "away_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.20062,
+        "xgboost": 0.20091,
+        "catboost": 0.20091,
+        "lightgbm": 0.20107,
+        "extra_trees": 0.20138,
+        "random_forest": 0.20314,
+        "hist_gradient_boosting": 0.20333,
+        "poisson": 0.20684
+      },
+      "selected": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.19698,
+        "log_loss": 0.57889,
+        "observed": 0.30458,
+        "predicted": 0.30746
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.19697,
+        "log_loss": 0.58052,
+        "observed": 0.30458,
+        "predicted": 0.30919
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_1x": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.20063,
+        "xgboost": 0.20091,
+        "catboost": 0.20091,
+        "lightgbm": 0.20107,
+        "extra_trees": 0.20138,
+        "hist_gradient_boosting": 0.20255,
+        "random_forest": 0.20314,
+        "poisson": 0.20684
+      },
+      "selected": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.19698,
+        "log_loss": 0.57888,
+        "observed": 0.69542,
+        "predicted": 0.69254
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.19693,
+        "log_loss": 0.5804,
+        "observed": 0.69542,
+        "predicted": 0.69092
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_x2": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.22892,
+        "lightgbm": 0.22894,
+        "xgboost": 0.22911,
+        "catboost": 0.22912,
+        "extra_trees": 0.22921,
+        "random_forest": 0.22973,
+        "hist_gradient_boosting": 0.23071,
+        "poisson": 0.2342
+      },
+      "selected": [
+        "logistic",
+        "lightgbm",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.22944,
+        "log_loss": 0.65046,
+        "observed": 0.55844,
+        "predicted": 0.56711
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.23115,
+        "log_loss": 0.6554,
+        "observed": 0.55844,
+        "predicted": 0.57025
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_12": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11731,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19493,
+        "logistic": 0.195,
+        "xgboost": 0.19503,
+        "extra_trees": 0.19539,
+        "lightgbm": 0.19562,
+        "poisson": 0.19576,
+        "hist_gradient_boosting": 0.19592,
+        "random_forest": 0.19677
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.18958,
+        "log_loss": 0.56687,
+        "observed": 0.74614,
+        "predicted": 0.73926
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.18988,
+        "log_loss": 0.57076,
+        "observed": 0.74614,
+        "predicted": 0.74106
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "corners_o65": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11728,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.13837,
+        "catboost": 0.13837,
+        "xgboost": 0.13849,
+        "lightgbm": 0.13854,
+        "extra_trees": 0.13877,
+        "hist_gradient_boosting": 0.13918,
+        "random_forest": 0.13922,
+        "poisson": 0.14827
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.12903,
+        "log_loss": 0.42543,
+        "observed": 0.84661,
+        "predicted": 0.83973
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.12968,
+        "log_loss": 0.43351,
+        "observed": 0.84661,
+        "predicted": 0.84217
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11729,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.08407,
+        "hist_gradient_boosting": 0.08409,
+        "catboost": 0.08415,
+        "xgboost": 0.08416,
+        "lightgbm": 0.08428,
+        "logistic": 0.08438,
+        "random_forest": 0.0845,
+        "poisson": 0.08567
+      },
+      "selected": [
+        "extra_trees",
+        "hist_gradient_boosting",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.09812,
+        "log_loss": 0.34455,
+        "observed": 0.88826,
+        "predicted": 0.8842
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.09945,
+        "log_loss": 0.35304,
+        "observed": 0.88826,
+        "predicted": 0.90199
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11729,
+        "calibration": 4269,
+        "holdout": 4081
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.17095,
+        "catboost": 0.1711,
+        "xgboost": 0.17159,
+        "lightgbm": 0.17167,
+        "hist_gradient_boosting": 0.17175,
+        "logistic": 0.17218,
+        "random_forest": 0.1725,
+        "poisson": 0.17707
+      },
+      "selected": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4081,
+        "brier": 0.18965,
+        "log_loss": 0.56465,
+        "observed": 0.7356,
+        "predicted": 0.74184
+      },
+      "holdout_calibrated": {
+        "n": 4081,
+        "brier": 0.19104,
+        "log_loss": 0.56904,
+        "observed": 0.7356,
+        "predicted": 0.7696
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    }
+  },
+  "fixtures_seen": 0,
+  "fixture_issues": [
+    {
+      "league": "E0",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "E1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "E2",
+      "fixture": "Doncaster Rovers vs Huddersfield Town",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Doncaster Rovers",
+      "unmapped_away": "Huddersfield Town"
+    },
+    {
+      "league": "E3",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "D1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "D2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SP1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SP2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "I1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "I2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "F1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "F2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "N1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "B1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "P1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC0",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC1",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC3",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    }
+  ],
+  "competitions_configured": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "D1",
+    "D2",
+    "SP1",
+    "SP2",
+    "I1",
+    "I2",
+    "F1",
+    "F2",
+    "N1",
+    "B1",
+    "P1",
+    "SC0",
+    "SC1",
+    "SC2",
+    "SC3"
+  ],
+  "fixture_exclusion_counts": {
+    "NO_SCHEDULED_EVENTS": 18,
+    "UNMAPPED_TEAM": 1
+  },
+  "evaluated_cells": 0,
+  "research_qualified": [],
+  "publication_authorized": false,
+  "notes": [
+    "Models calibrated on a middle time slice, tested on a later holdout.",
+    "Models are research candidates, not independently approved for publication.",
+    "Cards are yellow cards only; verify settlement conventions.",
+    "Only verified ESPN pre-match fixtures with exact mapped teams evaluated.",
+    "No historical odds used."
+  ]
+}
