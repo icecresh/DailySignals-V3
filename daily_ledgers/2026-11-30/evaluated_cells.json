@@ -1,0 +1,652 @@
+[
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "fh_o05",
+    "probability": 0.746,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7262,
+      "xgboost": 0.7155,
+      "catboost": 0.7196
+    },
+    "model_disagreement": 0.0108,
+    "holdout_brier": 0.20152,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "ft_o15",
+    "probability": 0.8021,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7895,
+      "catboost": 0.7763,
+      "xgboost": 0.7914
+    },
+    "model_disagreement": 0.015,
+    "holdout_brier": 0.17196,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "ft_o25",
+    "probability": 0.5197,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5248,
+      "xgboost": 0.5333,
+      "logistic": 0.5369
+    },
+    "model_disagreement": 0.0121,
+    "holdout_brier": 0.24591,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "btts",
+    "probability": 0.5817,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5545,
+      "logistic": 0.5573,
+      "extra_trees": 0.5904
+    },
+    "model_disagreement": 0.0359,
+    "holdout_brier": 0.24634,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "home_win",
+    "probability": 0.3187,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.3372,
+      "xgboost": 0.3763,
+      "catboost": 0.3713
+    },
+    "model_disagreement": 0.0391,
+    "holdout_brier": 0.23007,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "draw",
+    "probability": 0.2488,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2616,
+      "logistic": 0.2549,
+      "xgboost": 0.2114
+    },
+    "model_disagreement": 0.0502,
+    "holdout_brier": 0.18925,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "away_win",
+    "probability": 0.3558,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.3926,
+      "catboost": 0.3682,
+      "xgboost": 0.3557
+    },
+    "model_disagreement": 0.0369,
+    "holdout_brier": 0.19888,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "dc_1x",
+    "probability": 0.6431,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6075,
+      "catboost": 0.6318,
+      "xgboost": 0.6443
+    },
+    "model_disagreement": 0.0368,
+    "holdout_brier": 0.19883,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "dc_x2",
+    "probability": 0.6828,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6634,
+      "xgboost": 0.6237,
+      "catboost": 0.6287
+    },
+    "model_disagreement": 0.0397,
+    "holdout_brier": 0.22996,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "dc_12",
+    "probability": 0.75,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7384,
+      "logistic": 0.7454,
+      "xgboost": 0.7886
+    },
+    "model_disagreement": 0.0502,
+    "holdout_brier": 0.18924,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "corners_o65",
+    "probability": 0.8529,
+    "models": [
+      "logistic",
+      "catboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8629,
+      "catboost": 0.8441,
+      "lightgbm": 0.8297
+    },
+    "model_disagreement": 0.0332,
+    "holdout_brier": 0.12949,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "cards_o15",
+    "probability": 0.8607,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8153,
+      "catboost": 0.8224,
+      "hist_gradient_boosting": 0.7957
+    },
+    "model_disagreement": 0.0267,
+    "holdout_brier": 0.09815,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "display": "Lecce vs Atalanta",
+      "kickoff": "2026-11-30T17:30Z",
+      "event_id": "401875095"
+    },
+    "market": "cards_o25",
+    "probability": 0.6899,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.6527,
+      "catboost": 0.6616,
+      "xgboost": 0.6053
+    },
+    "model_disagreement": 0.0562,
+    "holdout_brier": 0.18957,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "fh_o05",
+    "probability": 0.7143,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6927,
+      "xgboost": 0.7334,
+      "catboost": 0.7198
+    },
+    "model_disagreement": 0.0407,
+    "holdout_brier": 0.20152,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "ft_o15",
+    "probability": 0.7817,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7637,
+      "catboost": 0.772,
+      "xgboost": 0.7923
+    },
+    "model_disagreement": 0.0287,
+    "holdout_brier": 0.17196,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "ft_o25",
+    "probability": 0.5197,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5258,
+      "xgboost": 0.5963,
+      "logistic": 0.4986
+    },
+    "model_disagreement": 0.0977,
+    "holdout_brier": 0.24591,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "btts",
+    "probability": 0.5627,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5352,
+      "logistic": 0.5368,
+      "extra_trees": 0.5339
+    },
+    "model_disagreement": 0.0029,
+    "holdout_brier": 0.24634,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "home_win",
+    "probability": 0.2488,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2991,
+      "xgboost": 0.3142,
+      "catboost": 0.2694
+    },
+    "model_disagreement": 0.0448,
+    "holdout_brier": 0.23007,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "draw",
+    "probability": 0.2545,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.254,
+      "logistic": 0.2728,
+      "xgboost": 0.2088
+    },
+    "model_disagreement": 0.0641,
+    "holdout_brier": 0.18925,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "away_win",
+    "probability": 0.4582,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4249,
+      "catboost": 0.4362,
+      "xgboost": 0.4524
+    },
+    "model_disagreement": 0.0275,
+    "holdout_brier": 0.19888,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "dc_1x",
+    "probability": 0.5435,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5766,
+      "catboost": 0.5638,
+      "xgboost": 0.5476
+    },
+    "model_disagreement": 0.029,
+    "holdout_brier": 0.19883,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "dc_x2",
+    "probability": 0.7512,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7011,
+      "xgboost": 0.6858,
+      "catboost": 0.7306
+    },
+    "model_disagreement": 0.0448,
+    "holdout_brier": 0.22996,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "dc_12",
+    "probability": 0.7416,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.746,
+      "logistic": 0.7276,
+      "xgboost": 0.7912
+    },
+    "model_disagreement": 0.0636,
+    "holdout_brier": 0.18924,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "corners_o65",
+    "probability": 0.8142,
+    "models": [
+      "logistic",
+      "catboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8088,
+      "catboost": 0.824,
+      "lightgbm": 0.8212
+    },
+    "model_disagreement": 0.0152,
+    "holdout_brier": 0.12949,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "cards_o15",
+    "probability": 0.8607,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8363,
+      "catboost": 0.8349,
+      "hist_gradient_boosting": 0.8334
+    },
+    "model_disagreement": 0.0029,
+    "holdout_brier": 0.09815,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Cagliari",
+      "away": "Milan",
+      "display": "Cagliari vs AC Milan",
+      "kickoff": "2026-11-30T19:45Z",
+      "event_id": "401875019"
+    },
+    "market": "cards_o25",
+    "probability": 0.6899,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.6525,
+      "catboost": 0.6544,
+      "xgboost": 0.6028
+    },
+    "model_disagreement": 0.0516,
+    "holdout_brier": 0.18957,
+    "status": "REJECTED"
+  }
+]
