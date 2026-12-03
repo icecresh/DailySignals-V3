@@ -1,0 +1,327 @@
+[
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "fh_o05",
+    "probability": 0.7143,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.709,
+      "xgboost": 0.6892,
+      "catboost": 0.6991
+    },
+    "model_disagreement": 0.0198,
+    "holdout_brier": 0.20141,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "ft_o15",
+    "probability": 0.7405,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7557,
+      "catboost": 0.7615,
+      "xgboost": 0.7616
+    },
+    "model_disagreement": 0.0058,
+    "holdout_brier": 0.172,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "ft_o25",
+    "probability": 0.5197,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5222,
+      "xgboost": 0.5147,
+      "logistic": 0.5191
+    },
+    "model_disagreement": 0.0075,
+    "holdout_brier": 0.24586,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "btts",
+    "probability": 0.502,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5055,
+      "logistic": 0.5054,
+      "extra_trees": 0.501
+    },
+    "model_disagreement": 0.0045,
+    "holdout_brier": 0.24634,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "home_win",
+    "probability": 0.5795,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5527,
+      "xgboost": 0.5463,
+      "catboost": 0.5247
+    },
+    "model_disagreement": 0.028,
+    "holdout_brier": 0.22995,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "draw",
+    "probability": 0.2456,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.243,
+      "logistic": 0.2396,
+      "xgboost": 0.2292
+    },
+    "model_disagreement": 0.0138,
+    "holdout_brier": 0.18932,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "away_win",
+    "probability": 0.2315,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2052,
+      "catboost": 0.2283,
+      "xgboost": 0.2113
+    },
+    "model_disagreement": 0.0231,
+    "holdout_brier": 0.19881,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "dc_1x",
+    "probability": 0.7706,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7954,
+      "catboost": 0.7717,
+      "xgboost": 0.7887
+    },
+    "model_disagreement": 0.0237,
+    "holdout_brier": 0.19876,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "dc_x2",
+    "probability": 0.4203,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.447,
+      "xgboost": 0.4537,
+      "catboost": 0.4753
+    },
+    "model_disagreement": 0.0283,
+    "holdout_brier": 0.22984,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "dc_12",
+    "probability": 0.7654,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.757,
+      "logistic": 0.7605,
+      "xgboost": 0.7708
+    },
+    "model_disagreement": 0.0138,
+    "holdout_brier": 0.18932,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "corners_o65",
+    "probability": 0.8529,
+    "models": [
+      "logistic",
+      "catboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8492,
+      "catboost": 0.8486,
+      "lightgbm": 0.8557
+    },
+    "model_disagreement": 0.0071,
+    "holdout_brier": 0.12932,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "cards_o15",
+    "probability": 0.8799,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.881,
+      "catboost": 0.872,
+      "hist_gradient_boosting": 0.849
+    },
+    "model_disagreement": 0.032,
+    "holdout_brier": 0.098,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E0",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "display": "Tottenham Hotspur vs Fulham",
+      "kickoff": "2026-12-03T20:00Z",
+      "event_id": "401878749"
+    },
+    "market": "cards_o25",
+    "probability": 0.7347,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7151,
+      "catboost": 0.7245,
+      "xgboost": 0.734
+    },
+    "model_disagreement": 0.019,
+    "holdout_brier": 0.18944,
+    "status": "REJECTED"
+  }
+]
