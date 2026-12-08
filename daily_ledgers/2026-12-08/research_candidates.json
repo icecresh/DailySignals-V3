@@ -1,0 +1,1227 @@
+[
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "display": "Millwall vs Sheffield United",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880110"
+    },
+    "market": "fh_o05",
+    "probability": 0.7208,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7172,
+      "xgboost": 0.7026,
+      "catboost": 0.7035
+    },
+    "model_disagreement": 0.0146,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "display": "Millwall vs Sheffield United",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880110"
+    },
+    "market": "ft_o15",
+    "probability": 0.7642,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7627,
+      "catboost": 0.7552,
+      "extra_trees": 0.7893
+    },
+    "model_disagreement": 0.0341,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "display": "Millwall vs Sheffield United",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880110"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7274,
+      "logistic": 0.7195,
+      "xgboost": 0.7333
+    },
+    "model_disagreement": 0.0138,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "display": "Millwall vs Sheffield United",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880110"
+    },
+    "market": "corners_o65",
+    "probability": 0.8619,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8543,
+      "catboost": 0.8524,
+      "extra_trees": 0.8477
+    },
+    "model_disagreement": 0.0066,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "display": "Millwall vs Sheffield United",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880110"
+    },
+    "market": "cards_o25",
+    "probability": 0.8073,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7515,
+      "catboost": 0.7889,
+      "xgboost": 0.7705
+    },
+    "model_disagreement": 0.0374,
+    "holdout_brier": 0.18935,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7569,
+      "xgboost": 0.7265,
+      "catboost": 0.7223
+    },
+    "model_disagreement": 0.0347,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "ft_o15",
+    "probability": 0.8293,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8155,
+      "catboost": 0.7876,
+      "extra_trees": 0.8048
+    },
+    "model_disagreement": 0.0279,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "dc_1x",
+    "probability": 0.7052,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7304,
+      "xgboost": 0.6768,
+      "catboost": 0.7076
+    },
+    "model_disagreement": 0.0536,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "dc_12",
+    "probability": 0.7429,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7303,
+      "logistic": 0.7636,
+      "xgboost": 0.7296
+    },
+    "model_disagreement": 0.034,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "corners_o65",
+    "probability": 0.8698,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8842,
+      "catboost": 0.8453,
+      "extra_trees": 0.8608
+    },
+    "model_disagreement": 0.0389,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Bolton",
+      "display": "Swansea City vs Bolton Wanderers",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880108"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.881,
+      "catboost": 0.8705,
+      "xgboost": 0.8693
+    },
+    "model_disagreement": 0.0118,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7708,
+      "xgboost": 0.7593,
+      "catboost": 0.748
+    },
+    "model_disagreement": 0.0228,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "ft_o15",
+    "probability": 0.8395,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8373,
+      "catboost": 0.8177,
+      "extra_trees": 0.8179
+    },
+    "model_disagreement": 0.0196,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "ft_o25",
+    "probability": 0.7011,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.6152,
+      "logistic": 0.6269,
+      "xgboost": 0.624
+    },
+    "model_disagreement": 0.0117,
+    "holdout_brier": 0.2447,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "home_win",
+    "probability": 0.7313,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6295,
+      "xgboost": 0.664,
+      "lightgbm": 0.6723
+    },
+    "model_disagreement": 0.0428,
+    "holdout_brier": 0.22975,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "dc_1x",
+    "probability": 0.8462,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8453,
+      "xgboost": 0.8276,
+      "catboost": 0.7988
+    },
+    "model_disagreement": 0.0465,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "dc_12",
+    "probability": 0.7617,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7534,
+      "logistic": 0.778,
+      "xgboost": 0.762
+    },
+    "model_disagreement": 0.0246,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "corners_o65",
+    "probability": 0.9107,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8978,
+      "catboost": 0.8717,
+      "extra_trees": 0.8748
+    },
+    "model_disagreement": 0.0261,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "display": "West Bromwich Albion vs Cardiff City",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880107"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8799,
+      "catboost": 0.8751,
+      "xgboost": 0.8872
+    },
+    "model_disagreement": 0.0121,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "fh_o05",
+    "probability": 0.7098,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6999,
+      "xgboost": 0.6803,
+      "catboost": 0.6873
+    },
+    "model_disagreement": 0.0196,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "ft_o15",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.746,
+      "catboost": 0.7436,
+      "extra_trees": 0.7507
+    },
+    "model_disagreement": 0.0071,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "dc_1x",
+    "probability": 0.7881,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7896,
+      "xgboost": 0.7871,
+      "catboost": 0.7762
+    },
+    "model_disagreement": 0.0135,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7261,
+      "logistic": 0.7378,
+      "xgboost": 0.7096
+    },
+    "model_disagreement": 0.0282,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "corners_o65",
+    "probability": 0.8619,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.846,
+      "catboost": 0.844,
+      "extra_trees": 0.8656
+    },
+    "model_disagreement": 0.0217,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "display": "Wrexham vs Charlton Athletic",
+      "kickoff": "2026-12-08T19:45Z",
+      "event_id": "401880105"
+    },
+    "market": "cards_o15",
+    "probability": 0.914,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8847,
+      "catboost": 0.887,
+      "xgboost": 0.8904
+    },
+    "model_disagreement": 0.0057,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7145,
+      "xgboost": 0.7365,
+      "catboost": 0.7312
+    },
+    "model_disagreement": 0.022,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "ft_o15",
+    "probability": 0.7642,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7678,
+      "catboost": 0.7681,
+      "extra_trees": 0.7645
+    },
+    "model_disagreement": 0.0036,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "dc_1x",
+    "probability": 0.8725,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8834,
+      "xgboost": 0.813,
+      "catboost": 0.8254
+    },
+    "model_disagreement": 0.0704,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "dc_12",
+    "probability": 0.7458,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7565,
+      "logistic": 0.7331,
+      "xgboost": 0.7738
+    },
+    "model_disagreement": 0.0407,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "corners_o65",
+    "probability": 0.8698,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.85,
+      "catboost": 0.8605,
+      "extra_trees": 0.8693
+    },
+    "model_disagreement": 0.0193,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Watford",
+      "display": "Birmingham City vs Watford",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880112"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.873,
+      "catboost": 0.8795,
+      "xgboost": 0.8835
+    },
+    "model_disagreement": 0.0106,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7686,
+      "xgboost": 0.7593,
+      "catboost": 0.7467
+    },
+    "model_disagreement": 0.0219,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "ft_o15",
+    "probability": 0.8395,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8231,
+      "catboost": 0.8113,
+      "extra_trees": 0.8024
+    },
+    "model_disagreement": 0.0207,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "ft_o25",
+    "probability": 0.7011,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.633,
+      "logistic": 0.6012,
+      "xgboost": 0.6685
+    },
+    "model_disagreement": 0.0673,
+    "holdout_brier": 0.2447,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "dc_12",
+    "probability": 0.7617,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7531,
+      "logistic": 0.7789,
+      "xgboost": 0.7702
+    },
+    "model_disagreement": 0.0258,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "corners_o65",
+    "probability": 0.8698,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8889,
+      "catboost": 0.8671,
+      "extra_trees": 0.8699
+    },
+    "model_disagreement": 0.0217,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "display": "West Ham United vs Middlesbrough",
+      "kickoff": "2026-12-08T20:00Z",
+      "event_id": "401880106"
+    },
+    "market": "cards_o15",
+    "probability": 0.863,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8529,
+      "catboost": 0.8722,
+      "xgboost": 0.8598
+    },
+    "model_disagreement": 0.0193,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "fh_o05",
+    "probability": 0.7208,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7159,
+      "xgboost": 0.699,
+      "catboost": 0.7061
+    },
+    "model_disagreement": 0.0169,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "ft_o15",
+    "probability": 0.7476,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7675,
+      "catboost": 0.7402,
+      "extra_trees": 0.7158
+    },
+    "model_disagreement": 0.0517,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "dc_1x",
+    "probability": 0.8175,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8045,
+      "xgboost": 0.7905,
+      "catboost": 0.7958
+    },
+    "model_disagreement": 0.014,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7346,
+      "logistic": 0.7622,
+      "xgboost": 0.7223
+    },
+    "model_disagreement": 0.0399,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "corners_o65",
+    "probability": 0.8415,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8357,
+      "catboost": 0.8362,
+      "extra_trees": 0.8517
+    },
+    "model_disagreement": 0.016,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Ascoli",
+      "away": "Juve Stabia",
+      "display": "Ascoli vs Juve Stabia",
+      "kickoff": "2026-12-08T16:15Z",
+      "event_id": "401899508"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8883,
+      "catboost": 0.879,
+      "xgboost": 0.8848
+    },
+    "model_disagreement": 0.0093,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "fh_o05",
+    "probability": 0.7098,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7011,
+      "xgboost": 0.6885,
+      "catboost": 0.6945
+    },
+    "model_disagreement": 0.0126,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "ft_o15",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.756,
+      "catboost": 0.7404,
+      "extra_trees": 0.742
+    },
+    "model_disagreement": 0.0156,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "dc_x2",
+    "probability": 0.7325,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7178,
+      "xgboost": 0.6804,
+      "lightgbm": 0.677
+    },
+    "model_disagreement": 0.0408,
+    "holdout_brier": 0.2298,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7278,
+      "logistic": 0.7321,
+      "xgboost": 0.7395
+    },
+    "model_disagreement": 0.0117,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "corners_o65",
+    "probability": 0.8211,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8231,
+      "catboost": 0.8165,
+      "extra_trees": 0.8041
+    },
+    "model_disagreement": 0.0191,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Sampdoria",
+      "away": "Modena",
+      "display": "Sampdoria vs Modena",
+      "kickoff": "2026-12-08T18:30Z",
+      "event_id": "401899500"
+    },
+    "market": "cards_o15",
+    "probability": 0.918,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.9061,
+      "catboost": 0.8879,
+      "xgboost": 0.8986
+    },
+    "model_disagreement": 0.0182,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  }
+]
