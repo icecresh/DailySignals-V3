@@ -1,0 +1,1202 @@
+[
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "display": "Preston North End vs Portsmouth",
+      "kickoff": "2026-12-09T19:45Z",
+      "event_id": "401880102"
+    },
+    "market": "fh_o05",
+    "probability": 0.7031,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6841,
+      "xgboost": 0.684,
+      "catboost": 0.6838
+    },
+    "model_disagreement": 0.0003,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "display": "Preston North End vs Portsmouth",
+      "kickoff": "2026-12-09T19:45Z",
+      "event_id": "401880102"
+    },
+    "market": "ft_o15",
+    "probability": 0.7476,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7256,
+      "catboost": 0.7362,
+      "extra_trees": 0.7473
+    },
+    "model_disagreement": 0.0218,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "display": "Preston North End vs Portsmouth",
+      "kickoff": "2026-12-09T19:45Z",
+      "event_id": "401880102"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7241,
+      "logistic": 0.723,
+      "xgboost": 0.7305
+    },
+    "model_disagreement": 0.0075,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "display": "Preston North End vs Portsmouth",
+      "kickoff": "2026-12-09T19:45Z",
+      "event_id": "401880102"
+    },
+    "market": "corners_o65",
+    "probability": 0.8415,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8322,
+      "catboost": 0.8406,
+      "extra_trees": 0.8609
+    },
+    "model_disagreement": 0.0287,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "display": "Preston North End vs Portsmouth",
+      "kickoff": "2026-12-09T19:45Z",
+      "event_id": "401880102"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8546,
+      "catboost": 0.8961,
+      "xgboost": 0.8912
+    },
+    "model_disagreement": 0.0415,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.737,
+      "xgboost": 0.728,
+      "catboost": 0.7204
+    },
+    "model_disagreement": 0.0166,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "ft_o15",
+    "probability": 0.8293,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7902,
+      "catboost": 0.7785,
+      "extra_trees": 0.8118
+    },
+    "model_disagreement": 0.0333,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "dc_1x",
+    "probability": 0.7881,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7952,
+      "xgboost": 0.7763,
+      "catboost": 0.7876
+    },
+    "model_disagreement": 0.0189,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "dc_12",
+    "probability": 0.7429,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.748,
+      "logistic": 0.7424,
+      "xgboost": 0.7383
+    },
+    "model_disagreement": 0.0097,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "corners_o65",
+    "probability": 0.8698,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8683,
+      "catboost": 0.8623,
+      "extra_trees": 0.8649
+    },
+    "model_disagreement": 0.006,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Burnley",
+      "display": "Southampton vs Burnley",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401880101"
+    },
+    "market": "cards_o15",
+    "probability": 0.918,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8911,
+      "catboost": 0.8907,
+      "xgboost": 0.8978
+    },
+    "model_disagreement": 0.0071,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "fh_o05",
+    "probability": 0.7489,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7207,
+      "xgboost": 0.734,
+      "catboost": 0.7273
+    },
+    "model_disagreement": 0.0133,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "ft_o15",
+    "probability": 0.7642,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7688,
+      "catboost": 0.7629,
+      "extra_trees": 0.7728
+    },
+    "model_disagreement": 0.01,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "home_win",
+    "probability": 0.7313,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6078,
+      "xgboost": 0.6813,
+      "lightgbm": 0.6833
+    },
+    "model_disagreement": 0.0756,
+    "holdout_brier": 0.22975,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "dc_1x",
+    "probability": 0.8725,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8425,
+      "xgboost": 0.8434,
+      "catboost": 0.8048
+    },
+    "model_disagreement": 0.0386,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "dc_12",
+    "probability": 0.7617,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7611,
+      "logistic": 0.7522,
+      "xgboost": 0.79
+    },
+    "model_disagreement": 0.0379,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "corners_o65",
+    "probability": 0.8213,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8028,
+      "catboost": 0.8371,
+      "extra_trees": 0.8466
+    },
+    "model_disagreement": 0.0438,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Castellon",
+      "away": "Eibar",
+      "display": "Castell\u00f3n vs Eibar",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883120"
+    },
+    "market": "cards_o25",
+    "probability": 0.8663,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8189,
+      "catboost": 0.7951,
+      "xgboost": 0.8516
+    },
+    "model_disagreement": 0.0565,
+    "holdout_brier": 0.18935,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "display": "FC Andorra vs Mallorca",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883122"
+    },
+    "market": "ft_o15",
+    "probability": 0.7207,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7301,
+      "catboost": 0.7073,
+      "extra_trees": 0.7062
+    },
+    "model_disagreement": 0.0239,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "display": "FC Andorra vs Mallorca",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883122"
+    },
+    "market": "dc_x2",
+    "probability": 0.76,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7241,
+      "xgboost": 0.7129,
+      "lightgbm": 0.7441
+    },
+    "model_disagreement": 0.0312,
+    "holdout_brier": 0.2298,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "display": "FC Andorra vs Mallorca",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883122"
+    },
+    "market": "corners_o65",
+    "probability": 0.8213,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8269,
+      "catboost": 0.8066,
+      "extra_trees": 0.8289
+    },
+    "model_disagreement": 0.0223,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Andorra",
+      "away": "Mallorca",
+      "display": "FC Andorra vs Mallorca",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883122"
+    },
+    "market": "cards_o25",
+    "probability": 0.8933,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8742,
+      "catboost": 0.8412,
+      "xgboost": 0.9098
+    },
+    "model_disagreement": 0.0686,
+    "holdout_brier": 0.18935,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "fh_o05",
+    "probability": 0.7098,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6926,
+      "xgboost": 0.6787,
+      "catboost": 0.7011
+    },
+    "model_disagreement": 0.0225,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "ft_o15",
+    "probability": 0.7207,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7425,
+      "catboost": 0.7262,
+      "extra_trees": 0.7019
+    },
+    "model_disagreement": 0.0406,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "dc_1x",
+    "probability": 0.8175,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.807,
+      "xgboost": 0.7861,
+      "catboost": 0.7852
+    },
+    "model_disagreement": 0.0218,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.729,
+      "logistic": 0.7136,
+      "xgboost": 0.7272
+    },
+    "model_disagreement": 0.0155,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "corners_o65",
+    "probability": 0.8211,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8158,
+      "catboost": 0.8048,
+      "extra_trees": 0.8144
+    },
+    "model_disagreement": 0.011,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP2",
+      "home": "Granada",
+      "away": "Tenerife",
+      "display": "Granada vs Tenerife",
+      "kickoff": "2026-12-09T20:00Z",
+      "event_id": "401883142"
+    },
+    "market": "cards_o25",
+    "probability": 0.8933,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8718,
+      "catboost": 0.8222,
+      "xgboost": 0.8767
+    },
+    "model_disagreement": 0.0545,
+    "holdout_brier": 0.18935,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "display": "Arezzo vs Cesena",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899509"
+    },
+    "market": "ft_o15",
+    "probability": 0.7207,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6923,
+      "catboost": 0.7,
+      "extra_trees": 0.6912
+    },
+    "model_disagreement": 0.0088,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "display": "Arezzo vs Cesena",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899509"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7244,
+      "logistic": 0.7081,
+      "xgboost": 0.7241
+    },
+    "model_disagreement": 0.0163,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "display": "Arezzo vs Cesena",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899509"
+    },
+    "market": "corners_o65",
+    "probability": 0.8213,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8139,
+      "catboost": 0.823,
+      "extra_trees": 0.8449
+    },
+    "model_disagreement": 0.031,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "display": "Arezzo vs Cesena",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899509"
+    },
+    "market": "cards_o15",
+    "probability": 0.918,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.9038,
+      "catboost": 0.8921,
+      "xgboost": 0.8943
+    },
+    "model_disagreement": 0.0116,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "fh_o05",
+    "probability": 0.7031,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6925,
+      "xgboost": 0.6853,
+      "catboost": 0.6813
+    },
+    "model_disagreement": 0.0112,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "ft_o15",
+    "probability": 0.7207,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7409,
+      "catboost": 0.7196,
+      "extra_trees": 0.7332
+    },
+    "model_disagreement": 0.0214,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "dc_1x",
+    "probability": 0.7601,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.745,
+      "xgboost": 0.735,
+      "catboost": 0.7409
+    },
+    "model_disagreement": 0.01,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7143,
+      "logistic": 0.7182,
+      "xgboost": 0.7023
+    },
+    "model_disagreement": 0.0159,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "corners_o65",
+    "probability": 0.8213,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8243,
+      "catboost": 0.8194,
+      "extra_trees": 0.8161
+    },
+    "model_disagreement": 0.0083,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "display": "Catanzaro vs Virtus Entella",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899505"
+    },
+    "market": "cards_o25",
+    "probability": 0.8073,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7533,
+      "catboost": 0.775,
+      "xgboost": 0.7569
+    },
+    "model_disagreement": 0.0216,
+    "holdout_brier": 0.18935,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "display": "Empoli vs Sudtirol",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899504"
+    },
+    "market": "ft_o15",
+    "probability": 0.7207,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7183,
+      "catboost": 0.6962,
+      "extra_trees": 0.6796
+    },
+    "model_disagreement": 0.0387,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "display": "Empoli vs Sudtirol",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899504"
+    },
+    "market": "dc_12",
+    "probability": 0.7218,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7243,
+      "logistic": 0.7195,
+      "xgboost": 0.7197
+    },
+    "model_disagreement": 0.0048,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "display": "Empoli vs Sudtirol",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899504"
+    },
+    "market": "corners_o65",
+    "probability": 0.8415,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8357,
+      "catboost": 0.8367,
+      "extra_trees": 0.8591
+    },
+    "model_disagreement": 0.0234,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "display": "Empoli vs Sudtirol",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899504"
+    },
+    "market": "cards_o15",
+    "probability": 0.9016,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8789,
+      "catboost": 0.8847,
+      "xgboost": 0.888
+    },
+    "model_disagreement": 0.0092,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "fh_o05",
+    "probability": 0.7357,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7454,
+      "xgboost": 0.7152,
+      "catboost": 0.7177
+    },
+    "model_disagreement": 0.0302,
+    "holdout_brier": 0.20095,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "ft_o15",
+    "probability": 0.7526,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7936,
+      "catboost": 0.7421,
+      "extra_trees": 0.7584
+    },
+    "model_disagreement": 0.0515,
+    "holdout_brier": 0.17068,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "dc_1x",
+    "probability": 0.8175,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8015,
+      "xgboost": 0.7908,
+      "catboost": 0.7967
+    },
+    "model_disagreement": 0.0107,
+    "holdout_brier": 0.19708,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "dc_12",
+    "probability": 0.7617,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7584,
+      "logistic": 0.767,
+      "xgboost": 0.7687
+    },
+    "model_disagreement": 0.0103,
+    "holdout_brier": 0.18942,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "corners_o65",
+    "probability": 0.8213,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.825,
+      "catboost": 0.8174,
+      "extra_trees": 0.8288
+    },
+    "model_disagreement": 0.0114,
+    "holdout_brier": 0.12946,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "display": "Palermo vs Cremonese",
+      "kickoff": "2026-12-09T19:00Z",
+      "event_id": "401899501"
+    },
+    "market": "cards_o15",
+    "probability": 0.8522,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.85,
+      "catboost": 0.8385,
+      "xgboost": 0.8099
+    },
+    "model_disagreement": 0.0401,
+    "holdout_brier": 0.09727,
+    "status": "QUALIFIED"
+  }
+]
