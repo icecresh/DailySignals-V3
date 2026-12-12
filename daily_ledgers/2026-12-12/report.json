@@ -1,0 +1,2129 @@
+{
+  "date": "2026-12-12",
+  "as_of_utc": "2026-12-12T19:43:05.728635+00:00",
+  "status": "RESEARCH_ONLY_NOT_PRODUCTION_AUTHORIZED",
+  "sources": [
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+      "rows": 140
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+      "rows": 240
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E2.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E2.csv",
+      "rows": 204
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/E3.csv",
+      "rows": 552
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+      "rows": 213
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+      "rows": 108
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+      "rows": 126
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+      "rows": 152
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
+      "rows": 462
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+      "rows": 187
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+      "rows": 140
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
+      "rows": 380
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+      "rows": 160
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/F2.csv",
+      "rows": 379
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+      "rows": 305
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+      "rows": 126
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+      "rows": 134
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
+      "rows": 312
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
+      "rows": 311
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+      "rows": 117
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
+      "rows": 306
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+      "rows": 116
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
+      "rows": 228
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+      "rows": 101
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
+      "rows": 83
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC2.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC2.csv",
+      "rows": 84
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2324/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2425/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2526/SC3.csv",
+      "rows": 180
+    },
+    {
+      "url": "https://www.football-data.co.uk/mmz4281/2627/SC3.csv",
+      "rows": 79
+    }
+  ],
+  "warnings": [],
+  "historical_rows": 22360,
+  "feature_rows": 20436,
+  "split_dates": {
+    "calibration_start": "2025-09-13",
+    "holdout_start": "2026-03-18"
+  },
+  "evaluations": {
+    "fh_o05": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11950,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.20438,
+        "xgboost": 0.2045,
+        "catboost": 0.20468,
+        "lightgbm": 0.20488,
+        "extra_trees": 0.20504,
+        "hist_gradient_boosting": 0.20552,
+        "poisson": 0.2059,
+        "random_forest": 0.20633
+      },
+      "selected": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.20009,
+        "log_loss": 0.5891,
+        "observed": 0.72044,
+        "predicted": 0.70998
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.201,
+        "log_loss": 0.59505,
+        "observed": 0.72044,
+        "predicted": 0.72624
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.18431,
+        "catboost": 0.18466,
+        "xgboost": 0.18503,
+        "extra_trees": 0.18514,
+        "lightgbm": 0.18574,
+        "poisson": 0.18626,
+        "hist_gradient_boosting": 0.18739,
+        "random_forest": 0.1875
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.16997,
+        "log_loss": 0.5224,
+        "observed": 0.78153,
+        "predicted": 0.75842
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.1706,
+        "log_loss": 0.52621,
+        "observed": 0.78153,
+        "predicted": 0.76959
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "ft_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.2475,
+        "hist_gradient_boosting": 0.24769,
+        "logistic": 0.24774,
+        "xgboost": 0.24774,
+        "extra_trees": 0.24778,
+        "lightgbm": 0.24833,
+        "random_forest": 0.25027,
+        "poisson": 0.25213
+      },
+      "selected": [
+        "catboost",
+        "hist_gradient_boosting",
+        "logistic"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.24409,
+        "log_loss": 0.68122,
+        "observed": 0.54877,
+        "predicted": 0.51983
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.24522,
+        "log_loss": 0.69972,
+        "observed": 0.54877,
+        "predicted": 0.54149
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "btts": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.24781,
+        "logistic": 0.24789,
+        "extra_trees": 0.24852,
+        "xgboost": 0.24887,
+        "hist_gradient_boosting": 0.24915,
+        "poisson": 0.24947,
+        "lightgbm": 0.24972,
+        "random_forest": 0.25013
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.24583,
+        "log_loss": 0.68475,
+        "observed": 0.55862,
+        "predicted": 0.53656
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.24618,
+        "log_loss": 0.68815,
+        "observed": 0.55862,
+        "predicted": 0.5469
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "home_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.22813,
+        "xgboost": 0.22836,
+        "random_forest": 0.22861,
+        "catboost": 0.22869,
+        "lightgbm": 0.2287,
+        "extra_trees": 0.22927,
+        "hist_gradient_boosting": 0.22983,
+        "poisson": 0.23309
+      },
+      "selected": [
+        "logistic",
+        "xgboost",
+        "random_forest"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.22939,
+        "log_loss": 0.65031,
+        "observed": 0.44212,
+        "predicted": 0.43282
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.23138,
+        "log_loss": 0.65738,
+        "observed": 0.44212,
+        "predicted": 0.42916
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "draw": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19513,
+        "logistic": 0.19538,
+        "extra_trees": 0.19545,
+        "xgboost": 0.19552,
+        "poisson": 0.19576,
+        "lightgbm": 0.1958,
+        "hist_gradient_boosting": 0.19631,
+        "random_forest": 0.19744
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.18899,
+        "log_loss": 0.5655,
+        "observed": 0.25296,
+        "predicted": 0.26114
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.18919,
+        "log_loss": 0.569,
+        "observed": 0.25296,
+        "predicted": 0.2582
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "away_win": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.19999,
+        "catboost": 0.20052,
+        "xgboost": 0.20069,
+        "hist_gradient_boosting": 0.20089,
+        "lightgbm": 0.20094,
+        "extra_trees": 0.20104,
+        "random_forest": 0.2027,
+        "poisson": 0.20586
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.19696,
+        "log_loss": 0.57893,
+        "observed": 0.30493,
+        "predicted": 0.30713
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.19723,
+        "log_loss": 0.58117,
+        "observed": 0.30493,
+        "predicted": 0.31022
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_1x": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.19999,
+        "catboost": 0.20052,
+        "xgboost": 0.20069,
+        "lightgbm": 0.20094,
+        "extra_trees": 0.20104,
+        "hist_gradient_boosting": 0.20207,
+        "random_forest": 0.2027,
+        "poisson": 0.20586
+      },
+      "selected": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.19696,
+        "log_loss": 0.57893,
+        "observed": 0.69507,
+        "predicted": 0.69287
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.19725,
+        "log_loss": 0.58122,
+        "observed": 0.69507,
+        "predicted": 0.6898
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_x2": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "logistic": 0.22814,
+        "xgboost": 0.22836,
+        "random_forest": 0.22861,
+        "catboost": 0.22869,
+        "lightgbm": 0.2287,
+        "extra_trees": 0.22927,
+        "hist_gradient_boosting": 0.23107,
+        "poisson": 0.23309
+      },
+      "selected": [
+        "logistic",
+        "xgboost",
+        "random_forest"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.22938,
+        "log_loss": 0.65031,
+        "observed": 0.55788,
+        "predicted": 0.56718
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.23145,
+        "log_loss": 0.65754,
+        "observed": 0.55788,
+        "predicted": 0.57081
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "dc_12": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11952,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.19513,
+        "logistic": 0.19538,
+        "extra_trees": 0.19545,
+        "xgboost": 0.19552,
+        "poisson": 0.19576,
+        "hist_gradient_boosting": 0.19577,
+        "lightgbm": 0.1958,
+        "random_forest": 0.19744
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.18899,
+        "log_loss": 0.5655,
+        "observed": 0.74704,
+        "predicted": 0.73887
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.18919,
+        "log_loss": 0.56913,
+        "observed": 0.74704,
+        "predicted": 0.74178
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "corners_o65": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11949,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "catboost": 0.13734,
+        "logistic": 0.13736,
+        "xgboost": 0.13753,
+        "extra_trees": 0.13767,
+        "lightgbm": 0.13771,
+        "random_forest": 0.13816,
+        "hist_gradient_boosting": 0.13844,
+        "poisson": 0.14748
+      },
+      "selected": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.12945,
+        "log_loss": 0.42626,
+        "observed": 0.84581,
+        "predicted": 0.84099
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.12983,
+        "log_loss": 0.42952,
+        "observed": 0.84581,
+        "predicted": 0.84667
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o15": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11950,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.08457,
+        "catboost": 0.08469,
+        "xgboost": 0.08478,
+        "hist_gradient_boosting": 0.08488,
+        "logistic": 0.08496,
+        "random_forest": 0.08504,
+        "lightgbm": 0.08506,
+        "poisson": 0.08627
+      },
+      "selected": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.0969,
+        "log_loss": 0.34111,
+        "observed": 0.88966,
+        "predicted": 0.88269
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.09748,
+        "log_loss": 0.34443,
+        "observed": 0.88966,
+        "predicted": 0.90222
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    },
+    "cards_o25": {
+      "status": "VALIDATED_RESEARCH",
+      "sizes": {
+        "train": 11950,
+        "calibration": 4424,
+        "holdout": 4060
+      },
+      "candidate_calibration_brier": {
+        "extra_trees": 0.17308,
+        "catboost": 0.17308,
+        "xgboost": 0.17335,
+        "lightgbm": 0.17375,
+        "hist_gradient_boosting": 0.17397,
+        "logistic": 0.17398,
+        "random_forest": 0.17487,
+        "poisson": 0.17929
+      },
+      "selected": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "holdout_raw": {
+        "n": 4060,
+        "brier": 0.18757,
+        "log_loss": 0.55983,
+        "observed": 0.73892,
+        "predicted": 0.74135
+      },
+      "holdout_calibrated": {
+        "n": 4060,
+        "brier": 0.18902,
+        "log_loss": 0.56407,
+        "observed": 0.73892,
+        "predicted": 0.76321
+      },
+      "calibration": "isotonic trained only on chronological calibration slice"
+    }
+  },
+  "fixtures_seen": 6,
+  "fixture_issues": [
+    {
+      "league": "E0",
+      "event_id": "401879206",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E0",
+      "event_id": "401878744",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E0",
+      "event_id": "401878743",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E0",
+      "event_id": "401878742",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880094",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880093",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880091",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880100",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880098",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880097",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880095",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880092",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880090",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E1",
+      "event_id": "401880089",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880705",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880062",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880706",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880704",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880703",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880068",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880067",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880066",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880065",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880064",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E2",
+      "event_id": "401880063",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881225",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881217",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881228",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881227",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881226",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881224",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881223",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881222",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881221",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881220",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881219",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "E3",
+      "event_id": "401881218",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D1",
+      "event_id": "401884709",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D1",
+      "event_id": "401884703",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D1",
+      "event_id": "401884701",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D1",
+      "event_id": "401884708",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D1",
+      "event_id": "401884705",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D2",
+      "event_id": "401885029",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D2",
+      "event_id": "401885026",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D2",
+      "event_id": "401885023",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "D2",
+      "event_id": "401885027",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP1",
+      "event_id": "401882771",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP1",
+      "event_id": "401882767",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP1",
+      "event_id": "401882770",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP2",
+      "event_id": "401883089",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP2",
+      "event_id": "401883093",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP2",
+      "event_id": "401882288",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SP2",
+      "fixture": "Las Palmas vs RC Celta Fortuna",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "RC Celta Fortuna"
+    },
+    {
+      "league": "I1",
+      "event_id": "401874820",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I1",
+      "event_id": "401874982",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I2",
+      "event_id": "401899496",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I2",
+      "event_id": "401899495",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I2",
+      "event_id": "401899493",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I2",
+      "event_id": "401899498",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "I2",
+      "event_id": "401899492",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "F1",
+      "event_id": "401876370",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "F1",
+      "fixture": "Le Havre AC vs Le Mans",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Le Havre AC",
+      "unmapped_away": null
+    },
+    {
+      "league": "F2",
+      "event_id": "401876667",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "F2",
+      "event_id": "401876666",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "F2",
+      "event_id": "401876670",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "N1",
+      "event_id": "401875516",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "N1",
+      "event_id": "401875513",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "B1",
+      "event_id": "401878923",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "B1",
+      "event_id": "401878922",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "B1",
+      "fixture": "Waasland-Beveren vs Cercle Brugge KSV",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Waasland-Beveren",
+      "unmapped_away": "Cercle Brugge KSV"
+    },
+    {
+      "league": "B1",
+      "fixture": "Zulte-Waregem vs Standard Liege",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": "Zulte-Waregem",
+      "unmapped_away": null
+    },
+    {
+      "league": "P1",
+      "event_id": "401885373",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "P1",
+      "event_id": "401885371",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "P1",
+      "fixture": "Gil Vicente vs Sporting CP",
+      "error": "UNMAPPED_TEAM",
+      "unmapped_home": null,
+      "unmapped_away": "Sporting CP"
+    },
+    {
+      "league": "SC0",
+      "event_id": "401878313",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC0",
+      "event_id": "401878312",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC0",
+      "event_id": "401878310",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC1",
+      "event_id": "401878510",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC1",
+      "event_id": "401878509",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC1",
+      "event_id": "401878508",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC1",
+      "event_id": "401878507",
+      "error": "NOT_PREMATCH"
+    },
+    {
+      "league": "SC2",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    },
+    {
+      "league": "SC3",
+      "error": "NO_SCHEDULED_EVENTS",
+      "severity": "INFO"
+    }
+  ],
+  "competitions_configured": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "D1",
+    "D2",
+    "SP1",
+    "SP2",
+    "I1",
+    "I2",
+    "F1",
+    "F2",
+    "N1",
+    "B1",
+    "P1",
+    "SC0",
+    "SC1",
+    "SC2",
+    "SC3"
+  ],
+  "fixture_exclusion_counts": {
+    "NOT_PREMATCH": 76,
+    "NO_SCHEDULED_EVENTS": 2,
+    "UNMAPPED_TEAM": 5
+  },
+  "evaluated_cells": 78,
+  "research_qualified": [
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "fh_o05",
+      "probability": 0.7562,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.758,
+        "xgboost": 0.763,
+        "catboost": 0.7568
+      },
+      "model_disagreement": 0.0062,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "ft_o15",
+      "probability": 0.8112,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8341,
+        "catboost": 0.8107,
+        "xgboost": 0.8089
+      },
+      "model_disagreement": 0.0252,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "dc_1x",
+      "probability": 0.8163,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8492,
+        "catboost": 0.8013,
+        "xgboost": 0.7966
+      },
+      "model_disagreement": 0.0526,
+      "holdout_brier": 0.19725,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "dc_12",
+      "probability": 0.7795,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7705,
+        "logistic": 0.7592,
+        "extra_trees": 0.7567
+      },
+      "model_disagreement": 0.0138,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "corners_o65",
+      "probability": 0.8704,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8632,
+        "logistic": 0.893,
+        "xgboost": 0.875
+      },
+      "model_disagreement": 0.0297,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "SP1",
+        "home": "Betis",
+        "away": "Santander",
+        "display": "Real Betis vs Racing Santander",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401882775"
+      },
+      "market": "cards_o25",
+      "probability": 0.7924,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7541,
+        "catboost": 0.7849,
+        "xgboost": 0.8054
+      },
+      "model_disagreement": 0.0513,
+      "holdout_brier": 0.18902,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "fh_o05",
+      "probability": 0.7562,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7335,
+        "xgboost": 0.772,
+        "catboost": 0.7511
+      },
+      "model_disagreement": 0.0384,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "ft_o15",
+      "probability": 0.8112,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8005,
+        "catboost": 0.8112,
+        "xgboost": 0.8149
+      },
+      "model_disagreement": 0.0144,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "dc_1x",
+      "probability": 0.7843,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7783,
+        "catboost": 0.7664,
+        "xgboost": 0.7929
+      },
+      "model_disagreement": 0.0265,
+      "holdout_brier": 0.19725,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "dc_12",
+      "probability": 0.7895,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7634,
+        "logistic": 0.7778,
+        "extra_trees": 0.7667
+      },
+      "model_disagreement": 0.0145,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "corners_o65",
+      "probability": 0.8507,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8531,
+        "logistic": 0.8342,
+        "xgboost": 0.8611
+      },
+      "model_disagreement": 0.0269,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "I1",
+        "home": "Como",
+        "away": "Bologna",
+        "display": "Como vs Bologna",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401874821"
+      },
+      "market": "cards_o15",
+      "probability": 0.8643,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8353,
+        "catboost": 0.8338,
+        "xgboost": 0.8216
+      },
+      "model_disagreement": 0.0137,
+      "holdout_brier": 0.09748,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Angers",
+        "away": "Strasbourg",
+        "display": "Angers vs Strasbourg",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876376"
+      },
+      "market": "fh_o05",
+      "probability": 0.7392,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7356,
+        "xgboost": 0.719,
+        "catboost": 0.7143
+      },
+      "model_disagreement": 0.0214,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Angers",
+        "away": "Strasbourg",
+        "display": "Angers vs Strasbourg",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876376"
+      },
+      "market": "ft_o15",
+      "probability": 0.7868,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7911,
+        "catboost": 0.7633,
+        "xgboost": 0.7759
+      },
+      "model_disagreement": 0.0277,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Angers",
+        "away": "Strasbourg",
+        "display": "Angers vs Strasbourg",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876376"
+      },
+      "market": "dc_12",
+      "probability": 0.7319,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7392,
+        "logistic": 0.7413,
+        "extra_trees": 0.7415
+      },
+      "model_disagreement": 0.0024,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Angers",
+        "away": "Strasbourg",
+        "display": "Angers vs Strasbourg",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876376"
+      },
+      "market": "corners_o65",
+      "probability": 0.8704,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8553,
+        "logistic": 0.8721,
+        "xgboost": 0.8626
+      },
+      "model_disagreement": 0.0168,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Angers",
+        "away": "Strasbourg",
+        "display": "Angers vs Strasbourg",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876376"
+      },
+      "market": "cards_o15",
+      "probability": 0.8643,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8528,
+        "catboost": 0.8545,
+        "xgboost": 0.839
+      },
+      "model_disagreement": 0.0155,
+      "holdout_brier": 0.09748,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "fh_o05",
+      "probability": 0.7227,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7179,
+        "xgboost": 0.6814,
+        "catboost": 0.7198
+      },
+      "model_disagreement": 0.0384,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "ft_o15",
+      "probability": 0.744,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7658,
+        "catboost": 0.7593,
+        "xgboost": 0.7245
+      },
+      "model_disagreement": 0.0413,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "dc_1x",
+      "probability": 0.7607,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.755,
+        "catboost": 0.7436,
+        "xgboost": 0.7583
+      },
+      "model_disagreement": 0.0147,
+      "holdout_brier": 0.19725,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "dc_12",
+      "probability": 0.7606,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7617,
+        "logistic": 0.761,
+        "extra_trees": 0.7516
+      },
+      "model_disagreement": 0.0101,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "corners_o65",
+      "probability": 0.842,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8366,
+        "logistic": 0.8283,
+        "xgboost": 0.8443
+      },
+      "model_disagreement": 0.016,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Brest",
+        "away": "Troyes",
+        "display": "Brest vs Troyes",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876374"
+      },
+      "market": "cards_o15",
+      "probability": 0.8643,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8338,
+        "catboost": 0.8477,
+        "xgboost": 0.8594
+      },
+      "model_disagreement": 0.0256,
+      "holdout_brier": 0.09748,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Nice",
+        "away": "Lens",
+        "display": "Nice vs Lens",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876371"
+      },
+      "market": "fh_o05",
+      "probability": 0.7533,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7536,
+        "xgboost": 0.732,
+        "catboost": 0.7341
+      },
+      "model_disagreement": 0.0215,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Nice",
+        "away": "Lens",
+        "display": "Nice vs Lens",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876371"
+      },
+      "market": "ft_o15",
+      "probability": 0.8112,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7992,
+        "catboost": 0.7829,
+        "xgboost": 0.79
+      },
+      "model_disagreement": 0.0163,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Nice",
+        "away": "Lens",
+        "display": "Nice vs Lens",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876371"
+      },
+      "market": "dc_12",
+      "probability": 0.752,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7408,
+        "logistic": 0.7535,
+        "extra_trees": 0.7552
+      },
+      "model_disagreement": 0.0145,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Nice",
+        "away": "Lens",
+        "display": "Nice vs Lens",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876371"
+      },
+      "market": "corners_o65",
+      "probability": 0.8507,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8446,
+        "logistic": 0.8434,
+        "xgboost": 0.8553
+      },
+      "model_disagreement": 0.0119,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "F1",
+        "home": "Nice",
+        "away": "Lens",
+        "display": "Nice vs Lens",
+        "kickoff": "2026-12-12T19:45Z",
+        "event_id": "401876371"
+      },
+      "market": "cards_o15",
+      "probability": 0.911,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.8917,
+        "catboost": 0.879,
+        "xgboost": 0.8844
+      },
+      "model_disagreement": 0.0127,
+      "holdout_brier": 0.09748,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "fh_o05",
+      "probability": 0.7533,
+      "models": [
+        "logistic",
+        "xgboost",
+        "catboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7516,
+        "xgboost": 0.7336,
+        "catboost": 0.7211
+      },
+      "model_disagreement": 0.0305,
+      "holdout_brier": 0.201,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "ft_o15",
+      "probability": 0.8214,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.8209,
+        "catboost": 0.7986,
+        "xgboost": 0.8448
+      },
+      "model_disagreement": 0.0462,
+      "holdout_brier": 0.1706,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "dc_1x",
+      "probability": 0.7843,
+      "models": [
+        "logistic",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "logistic": 0.7655,
+        "catboost": 0.7726,
+        "xgboost": 0.8144
+      },
+      "model_disagreement": 0.0489,
+      "holdout_brier": 0.19725,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "dc_12",
+      "probability": 0.7895,
+      "models": [
+        "catboost",
+        "logistic",
+        "extra_trees"
+      ],
+      "model_probabilities": {
+        "catboost": 0.7416,
+        "logistic": 0.7984,
+        "extra_trees": 0.7579
+      },
+      "model_disagreement": 0.0568,
+      "holdout_brier": 0.18919,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "corners_o65",
+      "probability": 0.8889,
+      "models": [
+        "catboost",
+        "logistic",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "catboost": 0.8749,
+        "logistic": 0.8924,
+        "xgboost": 0.8684
+      },
+      "model_disagreement": 0.024,
+      "holdout_brier": 0.12983,
+      "status": "QUALIFIED"
+    },
+    {
+      "fixture": {
+        "league": "N1",
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "display": "PEC Zwolle vs Excelsior",
+        "kickoff": "2026-12-12T20:00Z",
+        "event_id": "401875515"
+      },
+      "market": "cards_o15",
+      "probability": 0.8643,
+      "models": [
+        "extra_trees",
+        "catboost",
+        "xgboost"
+      ],
+      "model_probabilities": {
+        "extra_trees": 0.7941,
+        "catboost": 0.8118,
+        "xgboost": 0.7987
+      },
+      "model_disagreement": 0.0176,
+      "holdout_brier": 0.09748,
+      "status": "QUALIFIED"
+    }
+  ],
+  "publication_authorized": false,
+  "notes": [
+    "Models calibrated on a middle time slice, tested on a later holdout.",
+    "Models are research candidates, not independently approved for publication.",
+    "Cards are yellow cards only; verify settlement conventions.",
+    "Only verified ESPN pre-match fixtures with exact mapped teams evaluated.",
+    "No historical odds used."
+  ]
+}
