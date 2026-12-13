@@ -1,0 +1,452 @@
+[
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "fh_o05",
+    "probability": 0.7562,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7698,
+      "xgboost": 0.7694,
+      "catboost": 0.7744
+    },
+    "model_disagreement": 0.005,
+    "holdout_brier": 0.201,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "ft_o15",
+    "probability": 0.9038,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8393,
+      "catboost": 0.8201,
+      "xgboost": 0.8329
+    },
+    "model_disagreement": 0.0193,
+    "holdout_brier": 0.1706,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "home_win",
+    "probability": 0.8889,
+    "models": [
+      "logistic",
+      "xgboost",
+      "random_forest"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7631,
+      "xgboost": 0.7804,
+      "random_forest": 0.7749
+    },
+    "model_disagreement": 0.0173,
+    "holdout_brier": 0.23138,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "dc_1x",
+    "probability": 0.9718,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.9212,
+      "catboost": 0.8889,
+      "xgboost": 0.9292
+    },
+    "model_disagreement": 0.0403,
+    "holdout_brier": 0.19725,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "dc_12",
+    "probability": 0.8611,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7872,
+      "logistic": 0.7685,
+      "extra_trees": 0.8148
+    },
+    "model_disagreement": 0.0462,
+    "holdout_brier": 0.18919,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "corners_o65",
+    "probability": 0.9135,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.8776,
+      "logistic": 0.8749,
+      "xgboost": 0.8988
+    },
+    "model_disagreement": 0.0239,
+    "holdout_brier": 0.12983,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SP1",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "display": "Real Madrid vs Osasuna",
+      "kickoff": "2026-12-13T20:00Z",
+      "event_id": "401882769"
+    },
+    "market": "cards_o15",
+    "probability": 0.8697,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8736,
+      "catboost": 0.8671,
+      "xgboost": 0.8539
+    },
+    "model_disagreement": 0.0198,
+    "holdout_brier": 0.09748,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "fh_o05",
+    "probability": 0.7533,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7383,
+      "xgboost": 0.7392,
+      "catboost": 0.7401
+    },
+    "model_disagreement": 0.0018,
+    "holdout_brier": 0.201,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "ft_o15",
+    "probability": 0.8112,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8076,
+      "catboost": 0.8083,
+      "xgboost": 0.8264
+    },
+    "model_disagreement": 0.0188,
+    "holdout_brier": 0.1706,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "dc_1x",
+    "probability": 0.7079,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7056,
+      "catboost": 0.6844,
+      "xgboost": 0.6998
+    },
+    "model_disagreement": 0.0212,
+    "holdout_brier": 0.19725,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "dc_12",
+    "probability": 0.7606,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7458,
+      "logistic": 0.7713,
+      "extra_trees": 0.7499
+    },
+    "model_disagreement": 0.0254,
+    "holdout_brier": 0.18919,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "corners_o65",
+    "probability": 0.8507,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.8493,
+      "logistic": 0.843,
+      "xgboost": 0.8516
+    },
+    "model_disagreement": 0.0086,
+    "holdout_brier": 0.12983,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Napoli",
+      "away": "Milan",
+      "display": "Napoli vs AC Milan",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401875028"
+    },
+    "market": "cards_o15",
+    "probability": 0.8643,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8449,
+      "catboost": 0.8227,
+      "xgboost": 0.8044
+    },
+    "model_disagreement": 0.0404,
+    "holdout_brier": 0.09748,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "F1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "display": "Lyon vs Marseille",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401876368"
+    },
+    "market": "fh_o05",
+    "probability": 0.7392,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7235,
+      "xgboost": 0.7234,
+      "catboost": 0.7243
+    },
+    "model_disagreement": 0.0008,
+    "holdout_brier": 0.201,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "F1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "display": "Lyon vs Marseille",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401876368"
+    },
+    "market": "ft_o15",
+    "probability": 0.7868,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7804,
+      "catboost": 0.779,
+      "xgboost": 0.7763
+    },
+    "model_disagreement": 0.0041,
+    "holdout_brier": 0.1706,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "F1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "display": "Lyon vs Marseille",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401876368"
+    },
+    "market": "dc_12",
+    "probability": 0.752,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7454,
+      "logistic": 0.7585,
+      "extra_trees": 0.7568
+    },
+    "model_disagreement": 0.0132,
+    "holdout_brier": 0.18919,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "F1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "display": "Lyon vs Marseille",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401876368"
+    },
+    "market": "corners_o65",
+    "probability": 0.8075,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.8226,
+      "logistic": 0.824,
+      "xgboost": 0.8046
+    },
+    "model_disagreement": 0.0194,
+    "holdout_brier": 0.12983,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "F1",
+      "home": "Lyon",
+      "away": "Marseille",
+      "display": "Lyon vs Marseille",
+      "kickoff": "2026-12-13T19:45Z",
+      "event_id": "401876368"
+    },
+    "market": "cards_o15",
+    "probability": 0.8697,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8805,
+      "catboost": 0.8585,
+      "xgboost": 0.8563
+    },
+    "model_disagreement": 0.0243,
+    "holdout_brier": 0.09748,
+    "status": "QUALIFIED"
+  }
+]
