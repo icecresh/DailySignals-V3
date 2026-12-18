@@ -1,0 +1,2277 @@
+[
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "fh_o05",
+    "probability": 0.7524,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.761,
+      "xgboost": 0.751,
+      "catboost": 0.7385
+    },
+    "model_disagreement": 0.0225,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "ft_o15",
+    "probability": 0.8116,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.819,
+      "catboost": 0.8038,
+      "xgboost": 0.8108
+    },
+    "model_disagreement": 0.0152,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "ft_o25",
+    "probability": 0.5886,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5777,
+      "logistic": 0.5965,
+      "xgboost": 0.6129
+    },
+    "model_disagreement": 0.0352,
+    "holdout_brier": 0.24326,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "btts",
+    "probability": 0.5855,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5585,
+      "logistic": 0.5553,
+      "xgboost": 0.5518
+    },
+    "model_disagreement": 0.0067,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "home_win",
+    "probability": 0.561,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5596,
+      "xgboost": 0.6287,
+      "catboost": 0.5991
+    },
+    "model_disagreement": 0.0691,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "draw",
+    "probability": 0.2198,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2344,
+      "logistic": 0.2276,
+      "xgboost": 0.2235
+    },
+    "model_disagreement": 0.0109,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "away_win",
+    "probability": 0.1891,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2034,
+      "xgboost": 0.1875,
+      "catboost": 0.2266
+    },
+    "model_disagreement": 0.0391,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "dc_1x",
+    "probability": 0.8127,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7961,
+      "xgboost": 0.8125,
+      "catboost": 0.7734
+    },
+    "model_disagreement": 0.0391,
+    "holdout_brier": 0.19711,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "dc_x2",
+    "probability": 0.4386,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4405,
+      "xgboost": 0.3713,
+      "catboost": 0.4009
+    },
+    "model_disagreement": 0.0691,
+    "holdout_brier": 0.23018,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "dc_12",
+    "probability": 0.7781,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7656,
+      "logistic": 0.7722,
+      "xgboost": 0.7765
+    },
+    "model_disagreement": 0.0109,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "corners_o65",
+    "probability": 0.8703,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8735,
+      "catboost": 0.8698,
+      "xgboost": 0.8972
+    },
+    "model_disagreement": 0.0274,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "cards_o15",
+    "probability": 0.9065,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8867,
+      "xgboost": 0.8831,
+      "catboost": 0.8788
+    },
+    "model_disagreement": 0.0079,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Sheffield United",
+      "display": "West Bromwich Albion vs Sheffield United",
+      "kickoff": "2026-12-18T20:00Z",
+      "event_id": "401880078"
+    },
+    "market": "cards_o25",
+    "probability": 0.7374,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7341,
+      "catboost": 0.734,
+      "xgboost": 0.728
+    },
+    "model_disagreement": 0.0061,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "fh_o05",
+    "probability": 0.9706,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8103,
+      "xgboost": 0.8336,
+      "catboost": 0.7815
+    },
+    "model_disagreement": 0.0521,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "ft_o15",
+    "probability": 0.9091,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8709,
+      "catboost": 0.8587,
+      "xgboost": 0.8929
+    },
+    "model_disagreement": 0.0342,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "ft_o25",
+    "probability": 0.8,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.6713,
+      "logistic": 0.663,
+      "xgboost": 0.6875
+    },
+    "model_disagreement": 0.0244,
+    "holdout_brier": 0.24326,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "btts",
+    "probability": 0.641,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.6006,
+      "logistic": 0.5956,
+      "xgboost": 0.6401
+    },
+    "model_disagreement": 0.0445,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "home_win",
+    "probability": 0.7558,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6501,
+      "xgboost": 0.6964,
+      "catboost": 0.6344
+    },
+    "model_disagreement": 0.062,
+    "holdout_brier": 0.23016,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "draw",
+    "probability": 0.1,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2117,
+      "logistic": 0.1929,
+      "xgboost": 0.1935
+    },
+    "model_disagreement": 0.0188,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "away_win",
+    "probability": 0.1176,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.1615,
+      "xgboost": 0.153,
+      "catboost": 0.1785
+    },
+    "model_disagreement": 0.0254,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "dc_1x",
+    "probability": 0.8667,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8382,
+      "xgboost": 0.847,
+      "catboost": 0.8215
+    },
+    "model_disagreement": 0.0254,
+    "holdout_brier": 0.19711,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "dc_x2",
+    "probability": 0.2442,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.3503,
+      "xgboost": 0.3036,
+      "catboost": 0.3656
+    },
+    "model_disagreement": 0.062,
+    "holdout_brier": 0.23018,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "dc_12",
+    "probability": 0.9,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7883,
+      "logistic": 0.8074,
+      "xgboost": 0.8065
+    },
+    "model_disagreement": 0.0191,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "corners_o65",
+    "probability": 0.8953,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8899,
+      "catboost": 0.8787,
+      "xgboost": 0.8904
+    },
+    "model_disagreement": 0.0117,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "cards_o15",
+    "probability": 0.8587,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8025,
+      "xgboost": 0.8183,
+      "catboost": 0.8191
+    },
+    "model_disagreement": 0.0166,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "D1",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "display": "Bayern Munich vs Werder Bremen",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401884700"
+    },
+    "market": "cards_o25",
+    "probability": 0.6897,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.6146,
+      "catboost": 0.6036,
+      "xgboost": 0.6289
+    },
+    "model_disagreement": 0.0253,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "fh_o05",
+    "probability": 0.9706,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8214,
+      "xgboost": 0.8078,
+      "catboost": 0.7786
+    },
+    "model_disagreement": 0.0428,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "ft_o15",
+    "probability": 0.9091,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.886,
+      "catboost": 0.8426,
+      "xgboost": 0.8793
+    },
+    "model_disagreement": 0.0433,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "ft_o25",
+    "probability": 0.8,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.6522,
+      "logistic": 0.6863,
+      "xgboost": 0.6723
+    },
+    "model_disagreement": 0.0341,
+    "holdout_brier": 0.24326,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "btts",
+    "probability": 0.5855,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5947,
+      "logistic": 0.6376,
+      "xgboost": 0.5849
+    },
+    "model_disagreement": 0.0527,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "home_win",
+    "probability": 0.4029,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4294,
+      "xgboost": 0.3674,
+      "catboost": 0.3924
+    },
+    "model_disagreement": 0.0621,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "draw",
+    "probability": 0.2198,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2369,
+      "logistic": 0.2054,
+      "xgboost": 0.2495
+    },
+    "model_disagreement": 0.0441,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "away_win",
+    "probability": 0.3582,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.3318,
+      "xgboost": 0.3314,
+      "catboost": 0.3729
+    },
+    "model_disagreement": 0.0415,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "dc_1x",
+    "probability": 0.6421,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6688,
+      "xgboost": 0.6686,
+      "catboost": 0.6271
+    },
+    "model_disagreement": 0.0417,
+    "holdout_brier": 0.19711,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "dc_x2",
+    "probability": 0.6,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5703,
+      "xgboost": 0.6326,
+      "catboost": 0.6076
+    },
+    "model_disagreement": 0.0623,
+    "holdout_brier": 0.23018,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "dc_12",
+    "probability": 0.7781,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7631,
+      "logistic": 0.794,
+      "xgboost": 0.7505
+    },
+    "model_disagreement": 0.0435,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "corners_o65",
+    "probability": 0.8703,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8999,
+      "catboost": 0.853,
+      "xgboost": 0.8722
+    },
+    "model_disagreement": 0.047,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "cards_o15",
+    "probability": 0.8587,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8133,
+      "xgboost": 0.7699,
+      "catboost": 0.7687
+    },
+    "model_disagreement": 0.0446,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "display": "Frosinone vs Lazio",
+      "kickoff": "2026-12-18T17:30Z",
+      "event_id": "401875016"
+    },
+    "market": "cards_o25",
+    "probability": 0.7209,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.697,
+      "catboost": 0.6572,
+      "xgboost": 0.6807
+    },
+    "model_disagreement": 0.0398,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "fh_o05",
+    "probability": 0.7524,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7654,
+      "xgboost": 0.7735,
+      "catboost": 0.7557
+    },
+    "model_disagreement": 0.0177,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "ft_o15",
+    "probability": 0.8116,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8231,
+      "catboost": 0.7919,
+      "xgboost": 0.8051
+    },
+    "model_disagreement": 0.0312,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "ft_o25",
+    "probability": 0.5886,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5816,
+      "logistic": 0.6013,
+      "xgboost": 0.5887
+    },
+    "model_disagreement": 0.0197,
+    "holdout_brier": 0.24326,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "btts",
+    "probability": 0.5855,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5795,
+      "logistic": 0.6051,
+      "xgboost": 0.5896
+    },
+    "model_disagreement": 0.0256,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "home_win",
+    "probability": 0.2282,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2054,
+      "xgboost": 0.2348,
+      "catboost": 0.2419
+    },
+    "model_disagreement": 0.0365,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "draw",
+    "probability": 0.2607,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2565,
+      "logistic": 0.2477,
+      "xgboost": 0.2335
+    },
+    "model_disagreement": 0.0229,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "away_win",
+    "probability": 0.5556,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5832,
+      "xgboost": 0.5733,
+      "catboost": 0.5281
+    },
+    "model_disagreement": 0.0551,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "dc_1x",
+    "probability": 0.4444,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4171,
+      "xgboost": 0.4267,
+      "catboost": 0.4719
+    },
+    "model_disagreement": 0.0548,
+    "holdout_brier": 0.19711,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "dc_x2",
+    "probability": 0.7718,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7946,
+      "xgboost": 0.7652,
+      "catboost": 0.7581
+    },
+    "model_disagreement": 0.0365,
+    "holdout_brier": 0.23018,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "dc_12",
+    "probability": 0.7366,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7435,
+      "logistic": 0.7515,
+      "xgboost": 0.7665
+    },
+    "model_disagreement": 0.0229,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "corners_o65",
+    "probability": 0.8703,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8819,
+      "catboost": 0.8562,
+      "xgboost": 0.8662
+    },
+    "model_disagreement": 0.0257,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "cards_o15",
+    "probability": 0.8587,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8125,
+      "xgboost": 0.8673,
+      "catboost": 0.8345
+    },
+    "model_disagreement": 0.0548,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I1",
+      "home": "Lecce",
+      "away": "Inter",
+      "display": "Lecce vs Internazionale",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401874996"
+    },
+    "market": "cards_o25",
+    "probability": 0.706,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.6615,
+      "catboost": 0.6748,
+      "xgboost": 0.6909
+    },
+    "model_disagreement": 0.0294,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "fh_o05",
+    "probability": 0.699,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7088,
+      "xgboost": 0.6754,
+      "catboost": 0.6815
+    },
+    "model_disagreement": 0.0334,
+    "holdout_brier": 0.20238,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "ft_o15",
+    "probability": 0.7426,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7554,
+      "catboost": 0.7379,
+      "xgboost": 0.7651
+    },
+    "model_disagreement": 0.0271,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "ft_o25",
+    "probability": 0.5014,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.4919,
+      "logistic": 0.5035,
+      "xgboost": 0.4761
+    },
+    "model_disagreement": 0.0275,
+    "holdout_brier": 0.24326,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "btts",
+    "probability": 0.5267,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5202,
+      "logistic": 0.5172,
+      "xgboost": 0.524
+    },
+    "model_disagreement": 0.0068,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "home_win",
+    "probability": 0.491,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4936,
+      "xgboost": 0.4793,
+      "catboost": 0.4886
+    },
+    "model_disagreement": 0.0144,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "draw",
+    "probability": 0.2746,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2657,
+      "logistic": 0.2486,
+      "xgboost": 0.2641
+    },
+    "model_disagreement": 0.0171,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "away_win",
+    "probability": 0.2369,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2457,
+      "xgboost": 0.2419,
+      "catboost": 0.2454
+    },
+    "model_disagreement": 0.0039,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "dc_1x",
+    "probability": 0.7621,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7538,
+      "xgboost": 0.7581,
+      "catboost": 0.7546
+    },
+    "model_disagreement": 0.0043,
+    "holdout_brier": 0.19711,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "dc_x2",
+    "probability": 0.5055,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5061,
+      "xgboost": 0.5207,
+      "catboost": 0.5114
+    },
+    "model_disagreement": 0.0146,
+    "holdout_brier": 0.23018,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "dc_12",
+    "probability": 0.7263,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7343,
+      "logistic": 0.7516,
+      "xgboost": 0.7359
+    },
+    "model_disagreement": 0.0172,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "corners_o65",
+    "probability": 0.8396,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8347,
+      "catboost": 0.8419,
+      "xgboost": 0.8465
+    },
+    "model_disagreement": 0.0118,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "cards_o15",
+    "probability": 0.917,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8911,
+      "xgboost": 0.8954,
+      "catboost": 0.8899
+    },
+    "model_disagreement": 0.0055,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "I2",
+      "home": "Verona",
+      "away": "Cremonese",
+      "display": "Hellas Verona vs Cremonese",
+      "kickoff": "2026-12-18T19:30Z",
+      "event_id": "401899484"
+    },
+    "market": "cards_o25",
+    "probability": 0.773,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7659,
+      "catboost": 0.7468,
+      "xgboost": 0.7438
+    },
+    "model_disagreement": 0.0222,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "fh_o05",
+    "probability": 0.751,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7369,
+      "xgboost": 0.7584,
+      "catboost": 0.7198
+    },
+    "model_disagreement": 0.0386,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "ft_o15",
+    "probability": 0.8116,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8023,
+      "catboost": 0.7937,
+      "xgboost": 0.8089
+    },
+    "model_disagreement": 0.0151,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "ft_o25",
+    "probability": 0.5521,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5424,
+      "logistic": 0.5444,
+      "xgboost": 0.549
+    },
+    "model_disagreement": 0.0066,
+    "holdout_brier": 0.24326,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "btts",
+    "probability": 0.5855,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5525,
+      "logistic": 0.5535,
+      "xgboost": 0.5722
+    },
+    "model_disagreement": 0.0196,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "home_win",
+    "probability": 0.561,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5566,
+      "xgboost": 0.6205,
+      "catboost": 0.5457
+    },
+    "model_disagreement": 0.0748,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "draw",
+    "probability": 0.2607,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2604,
+      "logistic": 0.2323,
+      "xgboost": 0.2471
+    },
+    "model_disagreement": 0.0282,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "away_win",
+    "probability": 0.2369,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2081,
+      "xgboost": 0.2222,
+      "catboost": 0.2633
+    },
+    "model_disagreement": 0.0552,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "dc_1x",
+    "probability": 0.7621,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7927,
+      "xgboost": 0.7778,
+      "catboost": 0.7367
+    },
+    "model_disagreement": 0.056,
+    "holdout_brier": 0.19711,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "dc_x2",
+    "probability": 0.4386,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.444,
+      "xgboost": 0.3795,
+      "catboost": 0.4543
+    },
+    "model_disagreement": 0.0748,
+    "holdout_brier": 0.23018,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "dc_12",
+    "probability": 0.7366,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7396,
+      "logistic": 0.7687,
+      "xgboost": 0.7529
+    },
+    "model_disagreement": 0.0291,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "corners_o65",
+    "probability": 0.8703,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8784,
+      "catboost": 0.8677,
+      "xgboost": 0.8894
+    },
+    "model_disagreement": 0.0217,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "cards_o15",
+    "probability": 0.8587,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8086,
+      "xgboost": 0.772,
+      "catboost": 0.8138
+    },
+    "model_disagreement": 0.0418,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "N1",
+      "home": "Telstar",
+      "away": "Willem II",
+      "display": "Telstar vs Willem II",
+      "kickoff": "2026-12-18T19:00Z",
+      "event_id": "401875503"
+    },
+    "market": "cards_o25",
+    "probability": 0.6897,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.6347,
+      "catboost": 0.6084,
+      "xgboost": 0.5817
+    },
+    "model_disagreement": 0.0531,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "fh_o05",
+    "probability": 0.7436,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7332,
+      "xgboost": 0.7194,
+      "catboost": 0.7122
+    },
+    "model_disagreement": 0.021,
+    "holdout_brier": 0.20238,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "ft_o15",
+    "probability": 0.7828,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.779,
+      "catboost": 0.7743,
+      "xgboost": 0.7973
+    },
+    "model_disagreement": 0.0231,
+    "holdout_brier": 0.16928,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "ft_o25",
+    "probability": 0.5519,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5131,
+      "logistic": 0.5295,
+      "xgboost": 0.5011
+    },
+    "model_disagreement": 0.0284,
+    "holdout_brier": 0.24326,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "btts",
+    "probability": 0.5855,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5492,
+      "logistic": 0.5784,
+      "xgboost": 0.5508
+    },
+    "model_disagreement": 0.0292,
+    "holdout_brier": 0.24625,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "home_win",
+    "probability": 0.2331,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2794,
+      "xgboost": 0.2875,
+      "catboost": 0.3215
+    },
+    "model_disagreement": 0.0421,
+    "holdout_brier": 0.23016,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "draw",
+    "probability": 0.2746,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.281,
+      "logistic": 0.2788,
+      "xgboost": 0.3008
+    },
+    "model_disagreement": 0.0219,
+    "holdout_brier": 0.19101,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "away_win",
+    "probability": 0.4533,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.4502,
+      "xgboost": 0.4327,
+      "catboost": 0.378
+    },
+    "model_disagreement": 0.0722,
+    "holdout_brier": 0.19705,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "dc_1x",
+    "probability": 0.5467,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.55,
+      "xgboost": 0.5673,
+      "catboost": 0.622
+    },
+    "model_disagreement": 0.072,
+    "holdout_brier": 0.19711,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "dc_x2",
+    "probability": 0.7669,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7205,
+      "xgboost": 0.7125,
+      "catboost": 0.6785
+    },
+    "model_disagreement": 0.042,
+    "holdout_brier": 0.23018,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "dc_12",
+    "probability": 0.7263,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.719,
+      "logistic": 0.7207,
+      "xgboost": 0.6992
+    },
+    "model_disagreement": 0.0214,
+    "holdout_brier": 0.191,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "corners_o65",
+    "probability": 0.8703,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8564,
+      "catboost": 0.8452,
+      "xgboost": 0.8776
+    },
+    "model_disagreement": 0.0323,
+    "holdout_brier": 0.12885,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "cards_o15",
+    "probability": 0.9065,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8795,
+      "xgboost": 0.8838,
+      "catboost": 0.8859
+    },
+    "model_disagreement": 0.0064,
+    "holdout_brier": 0.09792,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "B1",
+      "home": "Antwerp",
+      "away": "Oud-Heverlee Leuven",
+      "display": "Antwerp vs OH Leuven",
+      "kickoff": "2026-12-18T19:45Z",
+      "event_id": "401878914"
+    },
+    "market": "cards_o25",
+    "probability": 0.7737,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7545,
+      "catboost": 0.7501,
+      "xgboost": 0.7619
+    },
+    "model_disagreement": 0.0119,
+    "holdout_brier": 0.19096,
+    "status": "REJECTED"
+  }
+]
