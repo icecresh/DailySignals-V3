@@ -1,0 +1,327 @@
+[
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "fh_o05",
+    "probability": 0.7117,
+    "models": [
+      "logistic",
+      "extra_trees",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.6937,
+      "extra_trees": 0.6745,
+      "xgboost": 0.6962
+    },
+    "model_disagreement": 0.0217,
+    "holdout_brier": 0.19987,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "ft_o15",
+    "probability": 0.7296,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7369,
+      "catboost": 0.7334,
+      "xgboost": 0.728
+    },
+    "model_disagreement": 0.0088,
+    "holdout_brier": 0.16837,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "ft_o25",
+    "probability": 0.5005,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5026,
+      "logistic": 0.499,
+      "extra_trees": 0.5234
+    },
+    "model_disagreement": 0.0244,
+    "holdout_brier": 0.24379,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "btts",
+    "probability": 0.5431,
+    "models": [
+      "catboost",
+      "logistic",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "catboost": 0.5377,
+      "logistic": 0.5413,
+      "extra_trees": 0.5373
+    },
+    "model_disagreement": 0.004,
+    "holdout_brier": 0.24543,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "home_win",
+    "probability": 0.2218,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.2648,
+      "xgboost": 0.2674,
+      "lightgbm": 0.2532
+    },
+    "model_disagreement": 0.0141,
+    "holdout_brier": 0.22859,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "draw",
+    "probability": 0.2733,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.2654,
+      "logistic": 0.271,
+      "xgboost": 0.2612
+    },
+    "model_disagreement": 0.0098,
+    "holdout_brier": 0.19079,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "away_win",
+    "probability": 0.4492,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.474,
+      "catboost": 0.4593,
+      "xgboost": 0.4596
+    },
+    "model_disagreement": 0.0147,
+    "holdout_brier": 0.19726,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "dc_1x",
+    "probability": 0.5499,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.5249,
+      "catboost": 0.5407,
+      "xgboost": 0.5404
+    },
+    "model_disagreement": 0.0158,
+    "holdout_brier": 0.19725,
+    "status": "REJECTED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "dc_x2",
+    "probability": 0.7774,
+    "models": [
+      "logistic",
+      "xgboost",
+      "lightgbm"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7353,
+      "xgboost": 0.7326,
+      "lightgbm": 0.7468
+    },
+    "model_disagreement": 0.0141,
+    "holdout_brier": 0.2286,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "dc_12",
+    "probability": 0.7268,
+    "models": [
+      "catboost",
+      "logistic",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7346,
+      "logistic": 0.7296,
+      "xgboost": 0.7388
+    },
+    "model_disagreement": 0.0093,
+    "holdout_brier": 0.19074,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "corners_o65",
+    "probability": 0.8219,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8332,
+      "catboost": 0.8195,
+      "extra_trees": 0.8208
+    },
+    "model_disagreement": 0.0137,
+    "holdout_brier": 0.12823,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "cards_o15",
+    "probability": 0.9038,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8796,
+      "catboost": 0.8782,
+      "xgboost": 0.8861
+    },
+    "model_disagreement": 0.008,
+    "holdout_brier": 0.09733,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "SC1",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "display": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "2026-12-23T19:30Z",
+      "event_id": "401878501"
+    },
+    "market": "cards_o25",
+    "probability": 0.7337,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7305,
+      "catboost": 0.7408,
+      "xgboost": 0.7412
+    },
+    "model_disagreement": 0.0106,
+    "holdout_brier": 0.18889,
+    "status": "REJECTED"
+  }
+]
