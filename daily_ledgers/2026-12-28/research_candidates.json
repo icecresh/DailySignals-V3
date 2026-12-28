@@ -1,0 +1,127 @@
+[
+  {
+    "fixture": {
+      "league": "P1",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "display": "Gil Vicente vs Arouca",
+      "kickoff": "2026-12-28T18:45Z",
+      "event_id": "401885355"
+    },
+    "market": "ft_o15",
+    "probability": 0.717,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.685,
+      "catboost": 0.7031,
+      "extra_trees": 0.6826
+    },
+    "model_disagreement": 0.0205,
+    "holdout_brier": 0.1687,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "P1",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "display": "Gil Vicente vs Arouca",
+      "kickoff": "2026-12-28T18:45Z",
+      "event_id": "401885355"
+    },
+    "market": "dc_1x",
+    "probability": 0.7163,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7019,
+      "xgboost": 0.7227,
+      "catboost": 0.7188
+    },
+    "model_disagreement": 0.0208,
+    "holdout_brier": 0.19788,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "P1",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "display": "Gil Vicente vs Arouca",
+      "kickoff": "2026-12-28T18:45Z",
+      "event_id": "401885355"
+    },
+    "market": "dc_12",
+    "probability": 0.718,
+    "models": [
+      "catboost",
+      "extra_trees",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.713,
+      "extra_trees": 0.6956,
+      "logistic": 0.7105
+    },
+    "model_disagreement": 0.0175,
+    "holdout_brier": 0.19104,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "P1",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "display": "Gil Vicente vs Arouca",
+      "kickoff": "2026-12-28T18:45Z",
+      "event_id": "401885355"
+    },
+    "market": "corners_o65",
+    "probability": 0.7893,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7734,
+      "catboost": 0.8063,
+      "xgboost": 0.7962
+    },
+    "model_disagreement": 0.0329,
+    "holdout_brier": 0.12798,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "P1",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "display": "Gil Vicente vs Arouca",
+      "kickoff": "2026-12-28T18:45Z",
+      "event_id": "401885355"
+    },
+    "market": "cards_o25",
+    "probability": 0.8571,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8179,
+      "catboost": 0.8229,
+      "xgboost": 0.8397
+    },
+    "model_disagreement": 0.0218,
+    "holdout_brier": 0.18875,
+    "status": "QUALIFIED"
+  }
+]
