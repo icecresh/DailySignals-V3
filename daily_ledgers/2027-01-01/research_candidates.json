@@ -1,0 +1,1852 @@
+[
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7458,
+      "xgboost": 0.7099,
+      "catboost": 0.7112
+    },
+    "model_disagreement": 0.0359,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7951,
+      "catboost": 0.7638,
+      "extra_trees": 0.7699
+    },
+    "model_disagreement": 0.0312,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "dc_1x",
+    "probability": 0.7795,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7703,
+      "catboost": 0.7699,
+      "xgboost": 0.7615
+    },
+    "model_disagreement": 0.0088,
+    "holdout_brier": 0.19839,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7305,
+      "xgboost": 0.7353,
+      "logistic": 0.7561
+    },
+    "model_disagreement": 0.0256,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8724,
+      "catboost": 0.8618,
+      "xgboost": 0.8685
+    },
+    "model_disagreement": 0.0106,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Birmingham",
+      "away": "Portsmouth",
+      "display": "Birmingham City vs Portsmouth",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879665"
+    },
+    "market": "cards_o15",
+    "probability": 0.9026,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8883,
+      "xgboost": 0.8893,
+      "catboost": 0.8824
+    },
+    "model_disagreement": 0.0069,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "display": "Bristol City vs West Ham United",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879664"
+    },
+    "market": "ft_o15",
+    "probability": 0.7327,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7546,
+      "catboost": 0.7477,
+      "extra_trees": 0.7417
+    },
+    "model_disagreement": 0.0129,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "display": "Bristol City vs West Ham United",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879664"
+    },
+    "market": "dc_x2",
+    "probability": 0.7744,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7823,
+      "xgboost": 0.7044,
+      "catboost": 0.7084
+    },
+    "model_disagreement": 0.0779,
+    "holdout_brier": 0.22869,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "display": "Bristol City vs West Ham United",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879664"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7386,
+      "xgboost": 0.7704,
+      "logistic": 0.7274
+    },
+    "model_disagreement": 0.043,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "display": "Bristol City vs West Ham United",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879664"
+    },
+    "market": "corners_o65",
+    "probability": 0.9074,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8821,
+      "catboost": 0.8778,
+      "xgboost": 0.9135
+    },
+    "model_disagreement": 0.0357,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Bristol City",
+      "away": "West Ham",
+      "display": "Bristol City vs West Ham United",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879664"
+    },
+    "market": "cards_o15",
+    "probability": 0.862,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8368,
+      "xgboost": 0.8702,
+      "catboost": 0.8715
+    },
+    "model_disagreement": 0.0346,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "fh_o05",
+    "probability": 0.7295,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7297,
+      "xgboost": 0.703,
+      "catboost": 0.7083
+    },
+    "model_disagreement": 0.0267,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7712,
+      "catboost": 0.7697,
+      "extra_trees": 0.7728
+    },
+    "model_disagreement": 0.003,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "dc_1x",
+    "probability": 0.7168,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7269,
+      "catboost": 0.7253,
+      "xgboost": 0.7321
+    },
+    "model_disagreement": 0.0068,
+    "holdout_brier": 0.19839,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.743,
+      "xgboost": 0.7353,
+      "logistic": 0.7411
+    },
+    "model_disagreement": 0.0076,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "corners_o65",
+    "probability": 0.8615,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8485,
+      "catboost": 0.8523,
+      "xgboost": 0.8635
+    },
+    "model_disagreement": 0.015,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Middlesbrough",
+      "away": "Preston",
+      "display": "Middlesbrough vs Preston North End",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879661"
+    },
+    "market": "cards_o25",
+    "probability": 0.7852,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7693,
+      "catboost": 0.7496,
+      "hist_gradient_boosting": 0.7315
+    },
+    "model_disagreement": 0.0378,
+    "holdout_brier": 0.19008,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "fh_o05",
+    "probability": 0.7476,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7734,
+      "xgboost": 0.7365,
+      "catboost": 0.7396
+    },
+    "model_disagreement": 0.0368,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "ft_o15",
+    "probability": 0.8228,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8384,
+      "catboost": 0.8003,
+      "extra_trees": 0.8124
+    },
+    "model_disagreement": 0.0381,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "dc_1x",
+    "probability": 0.7168,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7145,
+      "catboost": 0.6886,
+      "xgboost": 0.6869
+    },
+    "model_disagreement": 0.0275,
+    "holdout_brier": 0.19839,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7411,
+      "xgboost": 0.7492,
+      "logistic": 0.7689
+    },
+    "model_disagreement": 0.0278,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "corners_o65",
+    "probability": 0.9074,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.9156,
+      "catboost": 0.8751,
+      "xgboost": 0.8976
+    },
+    "model_disagreement": 0.0404,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Southampton",
+      "away": "Cardiff",
+      "display": "Southampton vs Cardiff City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879658"
+    },
+    "market": "cards_o15",
+    "probability": 0.9026,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.9021,
+      "xgboost": 0.8849,
+      "catboost": 0.8741
+    },
+    "model_disagreement": 0.028,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7487,
+      "xgboost": 0.7341,
+      "catboost": 0.7318
+    },
+    "model_disagreement": 0.0169,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "ft_o15",
+    "probability": 0.8228,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7976,
+      "catboost": 0.7801,
+      "extra_trees": 0.7837
+    },
+    "model_disagreement": 0.0175,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "dc_1x",
+    "probability": 0.7951,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7877,
+      "catboost": 0.7638,
+      "xgboost": 0.7745
+    },
+    "model_disagreement": 0.0239,
+    "holdout_brier": 0.19839,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7367,
+      "xgboost": 0.7255,
+      "logistic": 0.7527
+    },
+    "model_disagreement": 0.0272,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8743,
+      "catboost": 0.8617,
+      "xgboost": 0.8638
+    },
+    "model_disagreement": 0.0126,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Swansea",
+      "away": "Charlton",
+      "display": "Swansea City vs Charlton Athletic",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401879657"
+    },
+    "market": "cards_o15",
+    "probability": 0.9179,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8987,
+      "xgboost": 0.8974,
+      "catboost": 0.8881
+    },
+    "model_disagreement": 0.0106,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7215,
+      "xgboost": 0.7187,
+      "catboost": 0.7298
+    },
+    "model_disagreement": 0.0111,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "ft_o15",
+    "probability": 0.8228,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7912,
+      "catboost": 0.7867,
+      "extra_trees": 0.7778
+    },
+    "model_disagreement": 0.0134,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "dc_1x",
+    "probability": 0.7718,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7716,
+      "catboost": 0.7416,
+      "xgboost": 0.763
+    },
+    "model_disagreement": 0.03,
+    "holdout_brier": 0.19839,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "dc_12",
+    "probability": 0.7822,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7561,
+      "xgboost": 0.7639,
+      "logistic": 0.761
+    },
+    "model_disagreement": 0.0079,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.867,
+      "catboost": 0.8678,
+      "xgboost": 0.8707
+    },
+    "model_disagreement": 0.0037,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "West Brom",
+      "away": "Stoke",
+      "display": "West Bromwich Albion vs Stoke City",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880563"
+    },
+    "market": "cards_o25",
+    "probability": 0.7852,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7503,
+      "catboost": 0.7416,
+      "hist_gradient_boosting": 0.7618
+    },
+    "model_disagreement": 0.0202,
+    "holdout_brier": 0.19008,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Bolton",
+      "display": "Wrexham vs Bolton Wanderers",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880564"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7546,
+      "catboost": 0.7599,
+      "extra_trees": 0.7889
+    },
+    "model_disagreement": 0.0343,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Bolton",
+      "display": "Wrexham vs Bolton Wanderers",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880564"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7444,
+      "xgboost": 0.7434,
+      "logistic": 0.7553
+    },
+    "model_disagreement": 0.0119,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Bolton",
+      "display": "Wrexham vs Bolton Wanderers",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880564"
+    },
+    "market": "corners_o65",
+    "probability": 0.8667,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8499,
+      "catboost": 0.8483,
+      "xgboost": 0.8683
+    },
+    "model_disagreement": 0.02,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Wrexham",
+      "away": "Bolton",
+      "display": "Wrexham vs Bolton Wanderers",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880564"
+    },
+    "market": "cards_o15",
+    "probability": 0.8983,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8849,
+      "xgboost": 0.8746,
+      "catboost": 0.869
+    },
+    "model_disagreement": 0.0159,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "display": "Burnley vs Sheffield United",
+      "kickoff": "2027-01-01T17:30Z",
+      "event_id": "401879663"
+    },
+    "market": "fh_o05",
+    "probability": 0.7295,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.717,
+      "xgboost": 0.6934,
+      "catboost": 0.6978
+    },
+    "model_disagreement": 0.0236,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "display": "Burnley vs Sheffield United",
+      "kickoff": "2027-01-01T17:30Z",
+      "event_id": "401879663"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7653,
+      "catboost": 0.756,
+      "extra_trees": 0.7991
+    },
+    "model_disagreement": 0.0431,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "display": "Burnley vs Sheffield United",
+      "kickoff": "2027-01-01T17:30Z",
+      "event_id": "401879663"
+    },
+    "market": "dc_12",
+    "probability": 0.7195,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7244,
+      "xgboost": 0.7157,
+      "logistic": 0.7177
+    },
+    "model_disagreement": 0.0088,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "display": "Burnley vs Sheffield United",
+      "kickoff": "2027-01-01T17:30Z",
+      "event_id": "401879663"
+    },
+    "market": "corners_o65",
+    "probability": 0.8667,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8548,
+      "catboost": 0.8464,
+      "xgboost": 0.8701
+    },
+    "model_disagreement": 0.0236,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E1",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "display": "Burnley vs Sheffield United",
+      "kickoff": "2027-01-01T17:30Z",
+      "event_id": "401879663"
+    },
+    "market": "cards_o25",
+    "probability": 0.7852,
+    "models": [
+      "extra_trees",
+      "catboost",
+      "hist_gradient_boosting"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.7377,
+      "catboost": 0.7687,
+      "hist_gradient_boosting": 0.7429
+    },
+    "model_disagreement": 0.031,
+    "holdout_brier": 0.19008,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "display": "Barnsley vs Notts County",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880024"
+    },
+    "market": "fh_o05",
+    "probability": 0.7295,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7096,
+      "xgboost": 0.6918,
+      "catboost": 0.6976
+    },
+    "model_disagreement": 0.0179,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "display": "Barnsley vs Notts County",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880024"
+    },
+    "market": "ft_o15",
+    "probability": 0.7327,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7535,
+      "catboost": 0.7458,
+      "extra_trees": 0.746
+    },
+    "model_disagreement": 0.0077,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "display": "Barnsley vs Notts County",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880024"
+    },
+    "market": "dc_12",
+    "probability": 0.7195,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7259,
+      "xgboost": 0.7198,
+      "logistic": 0.7309
+    },
+    "model_disagreement": 0.0112,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "display": "Barnsley vs Notts County",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880024"
+    },
+    "market": "corners_o65",
+    "probability": 0.8441,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8492,
+      "catboost": 0.8379,
+      "xgboost": 0.8329
+    },
+    "model_disagreement": 0.0163,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "display": "Barnsley vs Notts County",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880024"
+    },
+    "market": "cards_o15",
+    "probability": 0.9026,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8854,
+      "xgboost": 0.8833,
+      "catboost": 0.8893
+    },
+    "model_disagreement": 0.0059,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "display": "Bromley vs Stevenage",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880022"
+    },
+    "market": "ft_o15",
+    "probability": 0.7208,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7209,
+      "catboost": 0.714,
+      "extra_trees": 0.6842
+    },
+    "model_disagreement": 0.0366,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "display": "Bromley vs Stevenage",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880022"
+    },
+    "market": "dc_12",
+    "probability": 0.7195,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7237,
+      "xgboost": 0.723,
+      "logistic": 0.7294
+    },
+    "model_disagreement": 0.0065,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "display": "Bromley vs Stevenage",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880022"
+    },
+    "market": "corners_o65",
+    "probability": 0.8615,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8613,
+      "catboost": 0.846,
+      "xgboost": 0.8515
+    },
+    "model_disagreement": 0.0153,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "display": "Bromley vs Stevenage",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880022"
+    },
+    "market": "cards_o15",
+    "probability": 0.862,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8492,
+      "xgboost": 0.8459,
+      "catboost": 0.8674
+    },
+    "model_disagreement": 0.0214,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Reading",
+      "away": "Milton Keynes Dons",
+      "display": "Reading vs Milton Keynes Dons",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880018"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7693,
+      "xgboost": 0.7322,
+      "catboost": 0.7356
+    },
+    "model_disagreement": 0.0371,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Reading",
+      "away": "Milton Keynes Dons",
+      "display": "Reading vs Milton Keynes Dons",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880018"
+    },
+    "market": "ft_o15",
+    "probability": 0.8228,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8173,
+      "catboost": 0.7791,
+      "extra_trees": 0.7906
+    },
+    "model_disagreement": 0.0382,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Reading",
+      "away": "Milton Keynes Dons",
+      "display": "Reading vs Milton Keynes Dons",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880018"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7369,
+      "xgboost": 0.7266,
+      "logistic": 0.7644
+    },
+    "model_disagreement": 0.0378,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Reading",
+      "away": "Milton Keynes Dons",
+      "display": "Reading vs Milton Keynes Dons",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880018"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8725,
+      "catboost": 0.8516,
+      "xgboost": 0.871
+    },
+    "model_disagreement": 0.0209,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E2",
+      "home": "Reading",
+      "away": "Milton Keynes Dons",
+      "display": "Reading vs Milton Keynes Dons",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880018"
+    },
+    "market": "cards_o15",
+    "probability": 0.8983,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8992,
+      "xgboost": 0.8701,
+      "catboost": 0.8782
+    },
+    "model_disagreement": 0.0292,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Newport County",
+      "away": "Barnet",
+      "display": "Newport County vs Barnet",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880671"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7252,
+      "xgboost": 0.7174,
+      "catboost": 0.7111
+    },
+    "model_disagreement": 0.0141,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Newport County",
+      "away": "Barnet",
+      "display": "Newport County vs Barnet",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880671"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7627,
+      "catboost": 0.7598,
+      "extra_trees": 0.7648
+    },
+    "model_disagreement": 0.005,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Newport County",
+      "away": "Barnet",
+      "display": "Newport County vs Barnet",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880671"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7348,
+      "xgboost": 0.7361,
+      "logistic": 0.75
+    },
+    "model_disagreement": 0.0152,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Newport County",
+      "away": "Barnet",
+      "display": "Newport County vs Barnet",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880671"
+    },
+    "market": "corners_o65",
+    "probability": 0.8441,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8297,
+      "catboost": 0.8427,
+      "xgboost": 0.8394
+    },
+    "model_disagreement": 0.013,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Newport County",
+      "away": "Barnet",
+      "display": "Newport County vs Barnet",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880671"
+    },
+    "market": "cards_o15",
+    "probability": 0.8983,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8701,
+      "xgboost": 0.8769,
+      "catboost": 0.8746
+    },
+    "model_disagreement": 0.0068,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Port Vale",
+      "away": "Fleetwood Town",
+      "display": "Port Vale vs Fleetwood Town",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880669"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7602,
+      "xgboost": 0.7286,
+      "catboost": 0.7449
+    },
+    "model_disagreement": 0.0317,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Port Vale",
+      "away": "Fleetwood Town",
+      "display": "Port Vale vs Fleetwood Town",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880669"
+    },
+    "market": "ft_o15",
+    "probability": 0.8228,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8161,
+      "catboost": 0.7851,
+      "extra_trees": 0.7529
+    },
+    "model_disagreement": 0.0632,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Port Vale",
+      "away": "Fleetwood Town",
+      "display": "Port Vale vs Fleetwood Town",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880669"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7486,
+      "xgboost": 0.749,
+      "logistic": 0.7699
+    },
+    "model_disagreement": 0.0213,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Port Vale",
+      "away": "Fleetwood Town",
+      "display": "Port Vale vs Fleetwood Town",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880669"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8619,
+      "catboost": 0.8589,
+      "xgboost": 0.8676
+    },
+    "model_disagreement": 0.0088,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Port Vale",
+      "away": "Fleetwood Town",
+      "display": "Port Vale vs Fleetwood Town",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880669"
+    },
+    "market": "cards_o15",
+    "probability": 0.862,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8583,
+      "xgboost": 0.8684,
+      "catboost": 0.8684
+    },
+    "model_disagreement": 0.0101,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "fh_o05",
+    "probability": 0.7408,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7393,
+      "xgboost": 0.6985,
+      "catboost": 0.7137
+    },
+    "model_disagreement": 0.0408,
+    "holdout_brier": 0.20105,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "ft_o15",
+    "probability": 0.7789,
+    "models": [
+      "logistic",
+      "catboost",
+      "extra_trees"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7909,
+      "catboost": 0.7703,
+      "extra_trees": 0.7696
+    },
+    "model_disagreement": 0.0213,
+    "holdout_brier": 0.17053,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "dc_x2",
+    "probability": 0.7744,
+    "models": [
+      "logistic",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.7432,
+      "xgboost": 0.7388,
+      "catboost": 0.7195
+    },
+    "model_disagreement": 0.0237,
+    "holdout_brier": 0.22869,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "dc_12",
+    "probability": 0.7365,
+    "models": [
+      "catboost",
+      "xgboost",
+      "logistic"
+    ],
+    "model_probabilities": {
+      "catboost": 0.7443,
+      "xgboost": 0.7412,
+      "logistic": 0.7404
+    },
+    "model_disagreement": 0.0039,
+    "holdout_brier": 0.19135,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "corners_o65",
+    "probability": 0.8739,
+    "models": [
+      "logistic",
+      "catboost",
+      "xgboost"
+    ],
+    "model_probabilities": {
+      "logistic": 0.8591,
+      "catboost": 0.8543,
+      "xgboost": 0.8706
+    },
+    "model_disagreement": 0.0163,
+    "holdout_brier": 0.12789,
+    "status": "QUALIFIED"
+  },
+  {
+    "fixture": {
+      "league": "E3",
+      "home": "Rochdale",
+      "away": "Chesterfield",
+      "display": "Rochdale vs Chesterfield",
+      "kickoff": "2027-01-01T15:00Z",
+      "event_id": "401880668"
+    },
+    "market": "cards_o15",
+    "probability": 0.862,
+    "models": [
+      "extra_trees",
+      "xgboost",
+      "catboost"
+    ],
+    "model_probabilities": {
+      "extra_trees": 0.8477,
+      "xgboost": 0.8627,
+      "catboost": 0.8664
+    },
+    "model_disagreement": 0.0186,
+    "holdout_brier": 0.09743,
+    "status": "QUALIFIED"
+  }
+]
